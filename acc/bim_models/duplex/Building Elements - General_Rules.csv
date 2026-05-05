@@ -1,0 +1,30 @@
+﻿Component,Type,Layer,Pset_*Common.IsExternal,Pset_WallCommon.LoadBearing,Classification Name
+Column,*,*,*,*,Columns
+Pile,*,*,*,*,Piles
+Footing,*,*,*,*,Foundations
+Wall,*,*,true,*,External Walls
+Wall,*Exterior*,*,*,*,External Walls
+Wall,*,*,*,true,Load Bearing Walls
+Wall,IW-4*,*,*,*,Load Bearing Walls
+Wall,*,*,*,*,Partition Walls
+Stair,*,*,*,*,Stairs
+Window,*,*,*,*,Windows
+Curtain Wall,*,*,*,*,External Walls
+Door,*,Exter*,*,*,External Doors
+Door,*,*,true,*,External Doors
+Door,*,*,*,*,Interior Doors
+Roof,*,*,*,*,Roof Slabs
+Slab,*,*,*,*,Floor Slabs
+Suspended Ceiling,*,*,*,*,Suspended Ceilings
+Object,*,*,*,*,Fixed Furnishings
+Ramp,*,*,*,*,Ramps
+Beam,*,*,*,*,Beams
+Furniture,*,*,*,*,Fixed Furnishings
+Sanitary Terminal,*,*,*,*,Plumbing Fixtures
+Electric Appliance,*,*,*,*,Electrical System
+Transport Element,*,*,*,*,Elevators
+Railing,*,*,*,*,Interior Railings
+Covering,*,*,*,*,Coverings
+Discrete Accessory,*,*,*,*,Other Equipments
+Slab,*balcony*,*,*,*,Balconies
+Wall,*balcony*,*,*,*,Balconies

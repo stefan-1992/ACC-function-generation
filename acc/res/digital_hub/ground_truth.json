@@ -1,0 +1,1923 @@
+{
+  "metadata": {
+    "model_name": "digital_hub",
+    "version": "v2",
+    "total_topics": 49,
+    "rules_count": 16,
+    "pass_rules_count": 5
+  },
+  "rules": {
+    "304_3_1_circular_space": {
+      "rule_code": "304.3.1",
+      "rule_title": "304_3_1_circular_space",
+      "question": "What spaces in the current IFC model do not have enough room for wheelchair turning space with the required diameter?",
+      "rule": "304.3.1 Circular Space\nCircular space shall have a diameter of 1.52 m (60 inches) minimum.",
+      "parameters": "Applicable Space Classifications: Balcony, Circulation, Garage, Habitable, Institutional, Lobby, Mercantile, Office, Parking, Production, Refuge, Stair Hall, Workplace",
+      "issues_count": 2,
+      "issues": [
+        {
+          "topic_id": "4e4756cd-0422-42b9-839f-22283c258681",
+          "title": "Space.-1.20 : Fluchtflur Ost[1-18]",
+          "description": "304.3.1 Circular Space\nSpace.-1.20 : Fluchtflur Ost[1-18] has not enough room for wheelchair turning space with diameter of 1.52 m. Largest possible space diameter is 1.17 m.\n",
+          "all_guids": [
+            "3DCde23Rb8uBrhrJgjcLQA"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQA",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DCde23Rb8uBrhrJgjcLQA"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "12b2c74f-bb39-4b8b-a981-5484df51cf28",
+          "title": "Space.-1.23 : Fluchtflur West[1-20]",
+          "description": "304.3.1 Circular Space\nSpace.-1.23 : Fluchtflur West[1-20] has not enough room for wheelchair turning space with diameter of 1.52 m. Largest possible space diameter is 1.17 m.\n",
+          "all_guids": [
+            "3DCde23Rb8uBrhrJgjcLQn"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQn",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DCde23Rb8uBrhrJgjcLQn"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        }
+      ]
+    },
+    "504_2_tread_length": {
+      "rule_code": "504.2",
+      "rule_title": "504_2_tread_length",
+      "question": "What stairs in the current IFC model have tread lengths that do not meet the required minimum?",
+      "rule": "504.2 Treads and Risers\nTreads shall be 11 inches (280 mm) deep minimum.",
+      "parameters": "Stair Classification: Stair*",
+      "issues_count": 2,
+      "issues": [
+        {
+          "topic_id": "6a4c6f3a-48ff-4442-9fbc-376aa2754b03",
+          "title": "Stair.-1.1: 270 Mm",
+          "description": "504.2 Treads and Risers\nStair Stair.-1.1 tread length is 0.27 m. The minimum length for the tread is 0.28 m.\n",
+          "all_guids": [
+            "0YVU7tDBX86u6UVVsSmdwD"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwD",
+              "ifc_type": "IfcStair"
+            }
+          ],
+          "required_guids": [
+            "0YVU7tDBX86u6UVVsSmdwD"
+          ],
+          "extraction_element": [
+            "IfcStair"
+          ]
+        },
+        {
+          "topic_id": "69a98fd8-fb46-4ecf-a39d-6480d0881209",
+          "title": "Stair.-1.2: 270 Mm",
+          "description": "504.2 Treads and Risers\nStair Stair.-1.2 tread length is 0.27 m. The minimum length for the tread is 0.28 m.\n",
+          "all_guids": [
+            "3LF03GdXv2GhSTK1xTZzXh"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXh",
+              "ifc_type": "IfcStair"
+            }
+          ],
+          "required_guids": [
+            "3LF03GdXv2GhSTK1xTZzXh"
+          ],
+          "extraction_element": [
+            "IfcStair"
+          ]
+        }
+      ]
+    },
+    "504_2_riser_height": {
+      "rule_code": "504.2",
+      "rule_title": "504_2_riser_height",
+      "question": "What stairs in the current IFC model have riser heights that do not meet the required minimum or maximum?",
+      "rule": "504.2 Treads and Risers\nRisers shall be 4 inches (100 mm) high minimum and 7 inches (180 mm) high maximum.",
+      "parameters": "Stair Classification: Stair*",
+      "issues_count": 2,
+      "issues": [
+        {
+          "topic_id": "188e8eb3-bfba-4e46-9b57-c098a001831f",
+          "title": "Stair.-2.1: 329 Mm",
+          "description": "504.2 Treads and Risers\nStair Stair.-2.1 has steps at the beginning that are non-uniform. Riser height at beginning is 0.33 m and elsewhere 0.18 m.\n",
+          "all_guids": [
+            "0YVU7tDBX86u6UVVsSmdx$",
+            "23Np8uMAvEN9H6Ds49deXD"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdx$",
+              "ifc_type": "IfcStair"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49deXD",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "0YVU7tDBX86u6UVVsSmdx$"
+          ],
+          "extraction_element": [
+            "IfcStair"
+          ]
+        },
+        {
+          "topic_id": "c699791b-7821-4db9-92b2-7e6e5b3d9bc0",
+          "title": "Stair.-2.2: 329 Mm",
+          "description": "504.2 Treads and Risers\nStair Stair.-2.2 has steps at the beginning that are non-uniform. Riser height at beginning is 0.33 m and elsewhere 0.18 m.\n",
+          "all_guids": [
+            "23Np8uMAvEN9H6Ds49deXD",
+            "3LF03GdXv2GhSTK1xTZzXx"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "23Np8uMAvEN9H6Ds49deXD",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXx",
+              "ifc_type": "IfcStair"
+            }
+          ],
+          "required_guids": [
+            "3LF03GdXv2GhSTK1xTZzXx"
+          ],
+          "extraction_element": [
+            "IfcStair"
+          ]
+        }
+      ]
+    },
+    "clearance_front_of_doors": {
+      "rule_code": "BIM Validation: Clearance in Front of Doors",
+      "rule_title": "clearance_front_of_doors",
+      "question": "What doors in the current IFC model do not have the required clearance in front of them because a component intersects the free area?",
+      "rule": "Clearance in Front of Doors\nThis rule checks there is enough clearance in front of doors.",
+      "parameters": "Width, Depth, Height Adjustment: 0.05 m; Check both sides: false; Exclude: Door is Hatch",
+      "issues_count": 6,
+      "issues": [
+        {
+          "topic_id": "a3916a92-d573-44d1-9a35-57d84f826d3f",
+          "title": "Slab.-1.1 Too Close To Door.-1.9 Component",
+          "description": "Clearance in Front of Doors\n- Component Slab.-1.1 intersects the required free area with dimensions 1.00 m and 0.91 m.\n",
+          "all_guids": [
+            "3LF03GdXv2GhSTK1xTZzYt",
+            "3LJODRGPbDdfXHXShFLBhv"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzYt",
+              "ifc_type": "IfcDoor"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLBhv",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "3LF03GdXv2GhSTK1xTZzYt"
+          ],
+          "extraction_element": [
+            "IfcDoor"
+          ]
+        },
+        {
+          "topic_id": "4bb89281-3fe2-4cfc-9f2b-cd9e5c99f1cf",
+          "title": "Slab.-1.1 Too Close To Door.-1.7 Component",
+          "description": "Clearance in Front of Doors\n- Component Slab.-1.1 intersects the required free area with dimensions 1.25 m and 0.91 m.\n",
+          "all_guids": [
+            "3LF03GdXv2GhSTK1xTZzXF",
+            "3LJODRGPbDdfXHXShFLBhv"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXF",
+              "ifc_type": "IfcDoor"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLBhv",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "3LF03GdXv2GhSTK1xTZzXF"
+          ],
+          "extraction_element": [
+            "IfcDoor"
+          ]
+        },
+        {
+          "topic_id": "6eb39146-03e6-4437-93df-16aae504abf7",
+          "title": "Slab.-1.2 Too Close To Door.-1.18 Component",
+          "description": "Clearance in Front of Doors\n- Component Slab.-1.2 intersects the required free area with dimensions 1.00 m and 0.91 m.\n",
+          "all_guids": [
+            "0YVU7tDBX86u6UVVsSmdsz",
+            "3LJODRGPbDdfXHXShFLBXo"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdsz",
+              "ifc_type": "IfcDoor"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLBXo",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "0YVU7tDBX86u6UVVsSmdsz"
+          ],
+          "extraction_element": [
+            "IfcDoor"
+          ]
+        },
+        {
+          "topic_id": "b030fc94-8e73-4780-a496-7c6149021148",
+          "title": "Slab.-1.2 Too Close To Door.-1.6 Component",
+          "description": "Clearance in Front of Doors\n- Component Slab.-1.2 intersects the required free area with dimensions 1.25 m and 0.91 m.\n",
+          "all_guids": [
+            "0YVU7tDBX86u6UVVsSmdwl",
+            "3LJODRGPbDdfXHXShFLBXo"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwl",
+              "ifc_type": "IfcDoor"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLBXo",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "0YVU7tDBX86u6UVVsSmdwl"
+          ],
+          "extraction_element": [
+            "IfcDoor"
+          ]
+        },
+        {
+          "topic_id": "c475e5bc-7dae-45bf-8d5d-e0cd255174b8",
+          "title": "Slab.0.1, Slab.0.3 Too Close To Door.0.1 Component",
+          "description": "Clearance in Front of Doors\n- Component Slab.0.1 intersects the required free area with dimensions 0.91 m and 0.25 m.<br/>\n- Slab.0.3 intersects the required free area in 2 locations: with dimensions  0.91 m and 0.25 m\n  1.00 m and 0.91 m\n",
+          "all_guids": [
+            "3LJODRGPbDdfXHXShFLASv",
+            "3LJODRGPbDdfXHXShFLAxF",
+            "3LJODRGPbDdfXHXShFLBb7"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3LJODRGPbDdfXHXShFLASv",
+              "ifc_type": "IfcDoor"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLAxF",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLBb7",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "3LJODRGPbDdfXHXShFLASv"
+          ],
+          "extraction_element": [
+            "IfcDoor"
+          ]
+        },
+        {
+          "topic_id": "ea44ab83-f60d-48de-a880-7201238004cd",
+          "title": "Slab.0.2, Slab.0.3 Too Close To Door.0.2 Component",
+          "description": "Clearance in Front of Doors\n- Component Slab.0.2 intersects the required free area with dimensions 0.91 m and 0.25 m.<br/>\n- Slab.0.3 intersects the required free area in 2 locations: with dimensions  0.91 m and 0.25 m\n  1.00 m and 0.91 m\n",
+          "all_guids": [
+            "3LJODRGPbDdfXHXShFLAS$",
+            "3LJODRGPbDdfXHXShFLAxF",
+            "3LJODRGPbDdfXHXShFLBWf"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3LJODRGPbDdfXHXShFLAS$",
+              "ifc_type": "IfcDoor"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLAxF",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLBWf",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "3LJODRGPbDdfXHXShFLAS$"
+          ],
+          "extraction_element": [
+            "IfcDoor"
+          ]
+        }
+      ]
+    },
+    "large_spaces_more_than_one_door": {
+      "rule_code": "Advanced Space Check: Large Spaces Have to Have More than One Door",
+      "rule_title": "large_spaces_more_than_one_door",
+      "question": "What large spaces in the current IFC model do not have the required minimum number of doors?",
+      "rule": "Large Spaces Have to Have More than One Door\nLarge spaces must have at least 2 doors.",
+      "parameters": "Include Space Group Type: Is Undefined; Include Space Area: ≥ 50.0; Exclude - Space Usage: One Of [Outdoor Space, Parking, Terrace]; Target Value: 2; Exclude door = Hatch",
+      "issues_count": 11,
+      "issues": [
+        {
+          "topic_id": "b1623d7f-6363-4c04-82a3-3eb24ac1020c",
+          "title": "Space.-1.1 : Vr/ar Lab[1-11]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+          "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+          "all_guids": [
+            "3DCde23Rb8uBrhrJgjcLQ2"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ2",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DCde23Rb8uBrhrJgjcLQ2"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "a56147be-641f-4cc1-8525-c03f4d87f7a4",
+          "title": "Space.-1.10 : Eingangsbereich / Flur[1-1]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+          "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+          "all_guids": [
+            "3DCde23Rb8uBrhrJgjcLQU"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQU",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DCde23Rb8uBrhrJgjcLQU"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "658f7e6c-2650-4812-80fb-38aa3f3acb0d",
+          "title": "Space.-1.12 : Open Workspace Eg[1-7]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+          "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+          "all_guids": [
+            "3DCde23Rb8uBrhrJgjcLQ6"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ6",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DCde23Rb8uBrhrJgjcLQ6"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "b2fcdaea-992b-4cad-9000-bc60da45dbb7",
+          "title": "Space.-1.2 : Veranstaltungsraum[1-12]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+          "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+          "all_guids": [
+            "3DCde23Rb8uBrhrJgjcLQ3"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ3",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DCde23Rb8uBrhrJgjcLQ3"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "f53e5236-b494-4799-9e72-73e0e629cc7d",
+          "title": "Space.-1.5 : Cafeteria[1-2]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+          "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+          "all_guids": [
+            "3DCde23Rb8uBrhrJgjcLQ0"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ0",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DCde23Rb8uBrhrJgjcLQ0"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "79eb7990-7c92-48e3-8f15-2a465f236cbc",
+          "title": "Space.-2.4 : Flur - Ug[0-1]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+          "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+          "all_guids": [
+            "1aFRCtje92oh3_jKdNxTM3"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM3",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "1aFRCtje92oh3_jKdNxTM3"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "23619426-b86c-4c7f-ba42-e153725190bb",
+          "title": "Space.-2.6 : Heizzentrale[0-5]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+          "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+          "all_guids": [
+            "1aFRCtje92oh3_jKdNxTMU"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMU",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "1aFRCtje92oh3_jKdNxTMU"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "81e83d66-d417-4409-a21b-ae8af5c31ada",
+          "title": "Space.-2.9 : Rlt-raum[0-10]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+          "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+          "all_guids": [
+            "1aFRCtje92oh3_jKdNxTMQ"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMQ",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "1aFRCtje92oh3_jKdNxTMQ"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "7ff0e915-aafa-4062-9fdb-eb34d53bd013",
+          "title": "Space.0.12 : Open Workspace 2[2-7]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+          "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+          "all_guids": [
+            "3DbdJyICv8GP1HEYzu7WjX"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjX",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DbdJyICv8GP1HEYzu7WjX"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "74e03264-5f5d-46c9-a0af-4b2c7d5867f4",
+          "title": "Space.0.24 : Seminarraum Groß - Teilbar[2-17]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+          "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+          "all_guids": [
+            "3DbdJyICv8GP1HEYzu7Wje"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wje",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DbdJyICv8GP1HEYzu7Wje"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "7af88e5c-c123-450e-932d-1ae81e7541d8",
+          "title": "Space.0.5 : Flur - Og[2-1]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+          "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+          "all_guids": [
+            "3DbdJyICv8GP1HEYzu7WjQ"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjQ",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DbdJyICv8GP1HEYzu7WjQ"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        }
+      ]
+    },
+    "slab_thickness": {
+      "rule_code": "BIM Validation: Slab Thickness",
+      "rule_title": "slab_thickness",
+      "question": "What slabs in the current IFC model have thickness that does not meet the required minimum or maximum?",
+      "rule": "Slab Thickness\nThis rule checks that slab thickness is not too small or too large. Minimum thickness 0.30 m, maximum 1.0 m.",
+      "parameters": "Exclude Slab Building Elements - General: One Of [Fixed Furnishings, Suspended Ceilings]; Include Slab Thickness: ≥ 0.30 m; Include Slab Thickness: ≤ 1.0 m",
+      "issues_count": 2,
+      "issues": [
+        {
+          "topic_id": "eecbe2a0-28ee-4cf8-a8b8-ead49a0f0b0c",
+          "title": "Wrong Value Of Property - Thickness: 0.00 M",
+          "description": "Slab Thickness\nSlab component(s) have wrong value. The actual value of Property: Thickness is 0.00 m. ≥ 0.03 m.\n",
+          "all_guids": [
+            "3A8hY1UoD7JhnLeZeDyU2J"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3A8hY1UoD7JhnLeZeDyU2J",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "3A8hY1UoD7JhnLeZeDyU2J"
+          ],
+          "extraction_element": [
+            "IfcSlab"
+          ]
+        },
+        {
+          "topic_id": "aabe6aa4-649d-4e0d-b339-9ff29d4c43c2",
+          "title": "Wrong Value Of Property - Thickness: 0.00 M",
+          "description": "Slab Thickness\nSlab component(s) have wrong value. The actual value of Property: Thickness is 0.00 m. ≥ 0.03 m.\n",
+          "all_guids": [
+            "3LJODRGPbDdfXHXShFL93Z",
+            "3LJODRGPbDdfXHXShFL9C6"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3LJODRGPbDdfXHXShFL93Z",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFL9C6",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "3LJODRGPbDdfXHXShFL93Z",
+            "3LJODRGPbDdfXHXShFL9C6"
+          ],
+          "extraction_element": [
+            "IfcSlab"
+          ]
+        }
+      ]
+    },
+    "slabs_guarded_against_falling": {
+      "rule_code": "Slabs must be Guarded against Falling",
+      "rule_title": "slabs_guarded_against_falling",
+      "question": "What slabs in the current IFC model are not guarded against falling (missing barriers or acceptable drop to landing)?",
+      "rule": "Slabs must be Guarded against Falling\nThis rule checks that it is not possible to fall from slabs. The rule checks that horizontal components are surrounded by vertical components, such as walls or railings. If no vertical component exists on the edge of a horizontal component, another horizontal component or stairs needs to continue and the drop to the other horizontal component must not be more than specified.",
+      "parameters": "Include Slab Building Elements - General: One Of [Balconies, Floor Slabs]. Barrier Components: Include Wall, Railing, Object, Column, Stair. Min barrier total height 1 m; max horizontal or vertical gap between barriers 0.1 m; max horizontal or vertical gap from platform to barriers 0.1 m. Fall and Landing: Include Slab, Site, Stair, Ramp. Max distance to landing 0.1 m; max fall 0.5 m; min landing width 0.2 m. Barrier height and climbable: distance to top of barrier (longest reach) 1 m; height of climb (unclimbable above) 0.6 m; side width (min foothold) 0.15 m. Barrier height measured from top of climbable curb: False",
+      "issues_count": 1,
+      "issues": [
+        {
+          "topic_id": "a2a8649f-299f-4c90-a139-32cf8285f0d4",
+          "title": "Slab.0.4",
+          "description": "Slabs must be Guarded against Falling\nSlab.0.4 has barriers that are too low. The required height of a barrier is 1.00 m, and the height in the model is 0.50 m.\n",
+          "all_guids": [
+            "12bPoIwbv0tBGfPfnvCUW2",
+            "12bPoIwbv0tBGfPfnvCUYu",
+            "12bPoIwbv0tBGfPfnvCUau",
+            "12bPoIwbv0tBGfPfnvCUc2",
+            "23Np8uMAvEN9H6Ds49de1S",
+            "23Np8uMAvEN9H6Ds49de3t",
+            "23Np8uMAvEN9H6Ds49de4U",
+            "23Np8uMAvEN9H6Ds49de77",
+            "23Np8uMAvEN9H6Ds49dh$Z",
+            "23Np8uMAvEN9H6Ds49dh_f",
+            "23Np8uMAvEN9H6Ds49dhvA",
+            "23Np8uMAvEN9H6Ds49dhvb",
+            "23Np8uMAvEN9H6Ds49dhw1",
+            "23Np8uMAvEN9H6Ds49dhxn",
+            "23Np8uMAvEN9H6Ds49dhyz",
+            "23Np8uMAvEN9H6Ds49dhzi",
+            "3BmeJtEDj3AQO77Os2w6ld"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "12bPoIwbv0tBGfPfnvCUW2",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "12bPoIwbv0tBGfPfnvCUYu",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "12bPoIwbv0tBGfPfnvCUau",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "12bPoIwbv0tBGfPfnvCUc2",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49de1S",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49de3t",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49de4U",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49de77",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49dh$Z",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49dh_f",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49dhvA",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49dhvb",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49dhw1",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49dhxn",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49dhyz",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49dhzi",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "3BmeJtEDj3AQO77Os2w6ld",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "3BmeJtEDj3AQO77Os2w6ld"
+          ],
+          "extraction_element": [
+            "IfcSlab"
+          ]
+        }
+      ]
+    },
+    "space_validation_inside": {
+      "rule_code": "General Space Check: Space Validation",
+      "rule_title": "space_validation_inside",
+      "question": "What spaces in the current IFC model have components incorrectly inside the space (space validation - inside check)?",
+      "rule": "Space Validation\nThis rule checks that space geometry and location are correct. It also checks intersections (inside only) with other components. This template focuses only on the 'inside' check: components that are inside the space.",
+      "parameters": "Include: Wall, CurtainWall, Column, Slab, Roof. Tolerance 0.03 m. Check Bottom surface: True; Check Top surface: False",
+      "issues_count": 10,
+      "issues": [
+        {
+          "topic_id": "c45ab82b-9b71-44da-a80e-a54fedbcaefb",
+          "title": "Space.0.5 : Flur - Og[2-1]",
+          "description": "Space Validation\n- Components Column.0.22, Column.0.23, Column.0.24, Column.0.27, Column.0.29, Column.0.30, Column.0.31, Column.0.32, Wall.0.17, Wall.0.25, Wall.0.26, and Wall.0.75 are inside the space.\n- Space intersects with Roof.0.3, Slab.0.3, and Slab.0.4. The intersection area is 1,809.24 m2.\n\n",
+          "all_guids": [
+            "0CWDnGbzX4Sf1BesL9Tj4o",
+            "23Np8uMAvEN9H6Ds49dhvA",
+            "23Np8uMAvEN9H6Ds49dhvb",
+            "23Np8uMAvEN9H6Ds49dhw1",
+            "23Np8uMAvEN9H6Ds49dhzi",
+            "3BmeJtEDj3AQO77Os2w6fK",
+            "3BmeJtEDj3AQO77Os2w6fM",
+            "3BmeJtEDj3AQO77Os2w6fW",
+            "3BmeJtEDj3AQO77Os2w6fY",
+            "3BmeJtEDj3AQO77Os2w6fe",
+            "3BmeJtEDj3AQO77Os2w6fg",
+            "3BmeJtEDj3AQO77Os2w6fi",
+            "3BmeJtEDj3AQO77Os2w6fk",
+            "3BmeJtEDj3AQO77Os2w6ld",
+            "3DbdJyICv8GP1HEYzu7WjQ",
+            "3LJODRGPbDdfXHXShFLAxF"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "0CWDnGbzX4Sf1BesL9Tj4o",
+              "ifc_type": "IfcRoof"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49dhvA",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49dhvb",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49dhw1",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "23Np8uMAvEN9H6Ds49dhzi",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "3BmeJtEDj3AQO77Os2w6fK",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "3BmeJtEDj3AQO77Os2w6fM",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "3BmeJtEDj3AQO77Os2w6fW",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "3BmeJtEDj3AQO77Os2w6fY",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "3BmeJtEDj3AQO77Os2w6fe",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "3BmeJtEDj3AQO77Os2w6fg",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "3BmeJtEDj3AQO77Os2w6fi",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "3BmeJtEDj3AQO77Os2w6fk",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "3BmeJtEDj3AQO77Os2w6ld",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjQ",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLAxF",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "3DbdJyICv8GP1HEYzu7WjQ"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "3f5c59b4-41bf-4e50-9d6e-234ead8a53eb",
+          "title": "Space.-1.22 : Treppenhaus West - Eg[1-19]",
+          "description": "Space Validation\n- Components Slab.-1.1.1 are inside the space.\n- Space intersects with Slab.-1.2 and Slab.0.5. The intersection area is 16.34 m2.\n\n",
+          "all_guids": [
+            "0YVU7tDBX86u6UVVsSmdw3",
+            "0YVU7tDBX86u6UVVsSmdwD",
+            "3BmeJtEDj3AQO77Os2w6ZR",
+            "3DCde23Rb8uBrhrJgjcLQr",
+            "3LJODRGPbDdfXHXShFLBXo"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdw3",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwD",
+              "ifc_type": "IfcStair"
+            },
+            {
+              "guid": "3BmeJtEDj3AQO77Os2w6ZR",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQr",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLBXo",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "3DCde23Rb8uBrhrJgjcLQr"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "6f386219-2c14-4339-a122-7138752373ec",
+          "title": "Space.-1.19 : Treppenhaus Ost - Eg[1-17]",
+          "description": "Space Validation\n- Components Slab.-1.2.1 are inside the space.\n- Space intersects with Slab.-1.1 and Slab.0.5. The intersection area is 16.34 m2.\n\n",
+          "all_guids": [
+            "3BmeJtEDj3AQO77Os2w6ZR",
+            "3DCde23Rb8uBrhrJgjcLQE",
+            "3LF03GdXv2GhSTK1xTZzXT",
+            "3LF03GdXv2GhSTK1xTZzXh",
+            "3LJODRGPbDdfXHXShFLBhv"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3BmeJtEDj3AQO77Os2w6ZR",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQE",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXT",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXh",
+              "ifc_type": "IfcStair"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLBhv",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "3DCde23Rb8uBrhrJgjcLQE"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "c46e54cf-7d66-4158-825d-5f64009faea5",
+          "title": "Space.-1.10 : Eingangsbereich / Flur[1-1]",
+          "description": "Space Validation\n- Components Slab.-1.3.1 are inside the space.\n- Space intersects with Slab.0.5 and Wall.-1.61. The intersection area is 458.92 m2.\n- Space perimeter is not totally aligned with bounding components. The total length of these segments is 5.92 m.\n\n",
+          "all_guids": [
+            "12bPoIwbv0tBGfPfnvCUq4",
+            "3BmeJtEDj3AQO77Os2w6ZR",
+            "3DCde23Rb8uBrhrJgjcLQU",
+            "3LF03GdXv2GhSTK1xTZzjL",
+            "3LF03GdXv2GhSTK1xTZzjV"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "12bPoIwbv0tBGfPfnvCUq4",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "3BmeJtEDj3AQO77Os2w6ZR",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQU",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzjL",
+              "ifc_type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzjV",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "3DCde23Rb8uBrhrJgjcLQU"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "ee7119f6-a9a5-45b4-8719-93fac2656aa9",
+          "title": "Space.-2.10 : Treppenhaus West - Ug[0-12]",
+          "description": "Space Validation\n- Components Slab.-2.1.1 are inside the space.\n- Space intersects with Slab.-1.5. The intersection area is 8.98 m2.\n\n",
+          "all_guids": [
+            "0YVU7tDBX86u6UVVsSmdx$",
+            "0YVU7tDBX86u6UVVsSmdxr",
+            "1aFRCtje92oh3_jKdNxTMP",
+            "3LJODRGPbDdfXHXShFL8tL"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdx$",
+              "ifc_type": "IfcStair"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdxr",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMP",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFL8tL",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "1aFRCtje92oh3_jKdNxTMP"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "c1b468dc-dab1-4f17-ace2-8a5cd849d497",
+          "title": "Space.-2.12 : Treppenhaus Ost - Ug[0-11]",
+          "description": "Space Validation\n- Components Slab.-2.2.1 are inside the space.\n- Space intersects with Slab.-1.5. The intersection area is 8.98 m2.\n\n",
+          "all_guids": [
+            "1aFRCtje92oh3_jKdNxTMR",
+            "3LF03GdXv2GhSTK1xTZzXj",
+            "3LF03GdXv2GhSTK1xTZzXx",
+            "3LJODRGPbDdfXHXShFL8tL"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMR",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXj",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXx",
+              "ifc_type": "IfcStair"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFL8tL",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "1aFRCtje92oh3_jKdNxTMR"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "bcc534fa-ee2c-40cd-9ea9-68b7ba9c2fad",
+          "title": "Space.0.26 : Treppenhaus Ost - Og[2-26]",
+          "description": "Space Validation\n- Components Slab.0.1 are inside the space.\n\n",
+          "all_guids": [
+            "3DbdJyICv8GP1HEYzu7Wjo",
+            "3LJODRGPbDdfXHXShFLBb7"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjo",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLBb7",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "3DbdJyICv8GP1HEYzu7Wjo"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "5e094567-876e-40c7-8395-9758a264c866",
+          "title": "Space.0.7 : Treppenhaus West - Og[2-25]",
+          "description": "Space Validation\n- Components Slab.0.2 are inside the space.\n\n",
+          "all_guids": [
+            "3DbdJyICv8GP1HEYzu7WjO",
+            "3LJODRGPbDdfXHXShFLBWf"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjO",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLBWf",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "3DbdJyICv8GP1HEYzu7WjO"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "b71fcfc1-2d5e-4b05-96f2-9e8b75f657d4",
+          "title": "Space.-1.25 : Wc Damen West - Eg[1-15]",
+          "description": "Space Validation\n- Components Wall.-1.19 are inside the space.\n- Space intersects with Wall.-1.53. The intersection area is 0.17 m2.\n- Space perimeter is not totally aligned with bounding components. The total length of these segments is 1.41 m.\n\n",
+          "all_guids": [
+            "1f8xgw5JXATObUegeSYZe0",
+            "3DCde23Rb8uBrhrJgjcLQV",
+            "3QqcDduqPAKPdXx7VmKQHt"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "1f8xgw5JXATObUegeSYZe0",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQV",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3QqcDduqPAKPdXx7VmKQHt",
+              "ifc_type": "IfcWall"
+            }
+          ],
+          "required_guids": [
+            "3DCde23Rb8uBrhrJgjcLQV"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "85978cc7-5bf0-4cde-815b-f93ae38c0280",
+          "title": "Space.-1.11 : Wc Damen Ost - Eg[13]",
+          "description": "Space Validation\n- Components Wall.-1.51 and Wall.-1.65 are inside the space.\n- Space perimeter is not totally aligned with bounding components. The total length of these segments is 1.41 m.\n\n",
+          "all_guids": [
+            "1f8xgw5JXATObUegeSYZBU",
+            "1f8xgw5JXATObUegeSYdES",
+            "3DCde23Rb8uBrhrJgjcLQQ"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "1f8xgw5JXATObUegeSYZBU",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "1f8xgw5JXATObUegeSYdES",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQQ",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DCde23Rb8uBrhrJgjcLQQ"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        }
+      ]
+    },
+    "space_validation_intersect": {
+      "rule_code": "General Space Check: Space Validation",
+      "rule_title": "space_validation_intersect",
+      "question": "What spaces in the current IFC model intersect with slabs, walls or other components (space validation - intersect check)?",
+      "rule": "Space Validation\nThis rule checks that space geometry and location are correct. It checks that space does not incorrectly intersect with slabs, walls or other components. This template focuses only on the 'intersect' check.",
+      "parameters": "Include: Wall, CurtainWall, Column, Slab, Roof. Tolerance 0.03 m. Check Bottom surface: True; Check Top surface: False; Exclude: If component is fully inside the space.",
+      "issues_count": 6,
+      "issues": [
+        {
+          "topic_id": "cd99e16c-fd94-43c3-8ce4-3a9aa4ba464c",
+          "title": "Space.-1.8 : Wc Herren West - Eg[1-16]",
+          "description": "Space Validation\n- Space intersects with Wall.-1.18. The intersection area is 0.06 m2.\n\n",
+          "all_guids": [
+            "3DCde23Rb8uBrhrJgjcLQS",
+            "3QqcDduqPAKPdXx7VmKQJ3"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQS",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3QqcDduqPAKPdXx7VmKQJ3",
+              "ifc_type": "IfcWall"
+            }
+          ],
+          "required_guids": [
+            "3DCde23Rb8uBrhrJgjcLQS"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "44682ec8-628d-41c0-98e4-be33693831d4",
+          "title": "Space.-1.9 : Wc Herren Ost - Eg[14]",
+          "description": "Space Validation\n- Space intersects with Wall.-1.48. The intersection area is 0.06 m2.\n\n",
+          "all_guids": [
+            "1f8xgw5JXATObUegeSYdTC",
+            "3DCde23Rb8uBrhrJgjcLQT"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "1f8xgw5JXATObUegeSYdTC",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQT",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DCde23Rb8uBrhrJgjcLQT"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "1edd9e23-d9fa-45e5-a272-89a99cbec84a",
+          "title": "Space.0.21 : Wc Damen Ost - Og[2-23]",
+          "description": "Space Validation\n- Space intersects with Wall.0.1 and Wall.0.8. The intersection area is 0.24 m2.\n- Space perimeter is not totally aligned with bounding components. The total length of these segments is 0.74 m.\n\n",
+          "all_guids": [
+            "1DnXIsP9rDi8TggM6J4Ggf",
+            "1DnXIsP9rDi8TggM6J4GnJ",
+            "3DbdJyICv8GP1HEYzu7Wjj"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "1DnXIsP9rDi8TggM6J4Ggf",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "1DnXIsP9rDi8TggM6J4GnJ",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjj",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DbdJyICv8GP1HEYzu7Wjj"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "e935e202-7812-4dbf-992e-a37cfa4acdda",
+          "title": "Space.0.19 : Wc Herren Ost - Og[2-24]",
+          "description": "Space Validation\n- Space intersects with Wall.0.10 and Wall.0.8. The intersection area is 0.24 m2.\n- Space perimeter is not totally aligned with bounding components. The total length of these segments is 0.71 m.\n\n",
+          "all_guids": [
+            "1DnXIsP9rDi8TggM6J4GiX",
+            "1DnXIsP9rDi8TggM6J4GnJ",
+            "3DbdJyICv8GP1HEYzu7Wjk"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "1DnXIsP9rDi8TggM6J4GiX",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "1DnXIsP9rDi8TggM6J4GnJ",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjk",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DbdJyICv8GP1HEYzu7Wjk"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "130162d5-d15f-45d2-a549-fb1a478fdc06",
+          "title": "Space.0.2 : Wc Herren West Og[2-22]",
+          "description": "Space Validation\n- Space intersects with Wall.0.14 and Wall.0.40. The intersection area is 0.24 m2.\n- Space perimeter is not totally aligned with bounding components. The total length of these segments is 0.74 m.\n\n",
+          "all_guids": [
+            "1DnXIsP9rDi8TggM6J4G3X",
+            "1DnXIsP9rDi8TggM6J4GJu",
+            "3DbdJyICv8GP1HEYzu7WjJ"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "1DnXIsP9rDi8TggM6J4G3X",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "1DnXIsP9rDi8TggM6J4GJu",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjJ",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DbdJyICv8GP1HEYzu7WjJ"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "37da61e4-5844-4689-966d-e571de86326c",
+          "title": "Space.0.1 : Wc Damen West - Og[2-21]",
+          "description": "Space Validation\n- Space intersects with Wall.0.32 and Wall.0.40. The intersection area is 0.24 m2.\n- Space perimeter is not totally aligned with bounding components. The total length of these segments is 0.71 m.\n\n",
+          "all_guids": [
+            "1DnXIsP9rDi8TggM6J4G7S",
+            "1DnXIsP9rDi8TggM6J4GJu",
+            "3DbdJyICv8GP1HEYzu7WjK"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "1DnXIsP9rDi8TggM6J4G7S",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "1DnXIsP9rDi8TggM6J4GJu",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjK",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DbdJyICv8GP1HEYzu7WjK"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        }
+      ]
+    },
+    "spaces_same_storey_same_bottom_elevation": {
+      "rule_code": "Spaces in Same Building Storey Must Have Same Bottom Elevation",
+      "rule_title": "spaces_same_storey_same_bottom_elevation",
+      "question": "What spaces in the same building storey in the current IFC model do not have the same bottom elevation?",
+      "rule": "Spaces in Same Building Storey Must Have Same Bottom Elevation\nThe rule checks that components in the model or in the same building storey with the same construction type have same dimensions.",
+      "parameters": "",
+      "issues_count": 5,
+      "issues": [
+        {
+          "topic_id": "aacf15c2-eb79-4df2-bb17-998b121a63c2",
+          "title": "Space Components, Arc, In E00_okrd, Bottom Elevation Differ",
+          "description": "Spaces in Same Building Storey Must Have Same Bottom Elevation\n",
+          "all_guids": [
+            "3DCde23Rb8uBrhrJgjcLQ0",
+            "3DCde23Rb8uBrhrJgjcLQ1",
+            "3DCde23Rb8uBrhrJgjcLQ2",
+            "3DCde23Rb8uBrhrJgjcLQ3",
+            "3DCde23Rb8uBrhrJgjcLQ4",
+            "3DCde23Rb8uBrhrJgjcLQ5",
+            "3DCde23Rb8uBrhrJgjcLQ6",
+            "3DCde23Rb8uBrhrJgjcLQ7",
+            "3DCde23Rb8uBrhrJgjcLQ8",
+            "3DCde23Rb8uBrhrJgjcLQ9",
+            "3DCde23Rb8uBrhrJgjcLQA",
+            "3DCde23Rb8uBrhrJgjcLQB",
+            "3DCde23Rb8uBrhrJgjcLQC",
+            "3DCde23Rb8uBrhrJgjcLQD",
+            "3DCde23Rb8uBrhrJgjcLQE",
+            "3DCde23Rb8uBrhrJgjcLQF",
+            "3DCde23Rb8uBrhrJgjcLQQ",
+            "3DCde23Rb8uBrhrJgjcLQS",
+            "3DCde23Rb8uBrhrJgjcLQT",
+            "3DCde23Rb8uBrhrJgjcLQU",
+            "3DCde23Rb8uBrhrJgjcLQV",
+            "3DCde23Rb8uBrhrJgjcLQm",
+            "3DCde23Rb8uBrhrJgjcLQn",
+            "3DCde23Rb8uBrhrJgjcLQo",
+            "3DCde23Rb8uBrhrJgjcLQr",
+            "3DbdJyICv8GP1HEYzu7WlY"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ0",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ1",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ2",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ3",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ4",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ5",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ6",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ7",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ8",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ9",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQA",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQB",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQC",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQD",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQE",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQF",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQQ",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQS",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQT",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQU",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQV",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQm",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQn",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQo",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQr",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WlY",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DCde23Rb8uBrhrJgjcLQ0",
+            "3DCde23Rb8uBrhrJgjcLQ1",
+            "3DCde23Rb8uBrhrJgjcLQ2",
+            "3DCde23Rb8uBrhrJgjcLQ3",
+            "3DCde23Rb8uBrhrJgjcLQ4",
+            "3DCde23Rb8uBrhrJgjcLQ5",
+            "3DCde23Rb8uBrhrJgjcLQ6",
+            "3DCde23Rb8uBrhrJgjcLQ7",
+            "3DCde23Rb8uBrhrJgjcLQ8",
+            "3DCde23Rb8uBrhrJgjcLQ9",
+            "3DCde23Rb8uBrhrJgjcLQA",
+            "3DCde23Rb8uBrhrJgjcLQB",
+            "3DCde23Rb8uBrhrJgjcLQC",
+            "3DCde23Rb8uBrhrJgjcLQD",
+            "3DCde23Rb8uBrhrJgjcLQE",
+            "3DCde23Rb8uBrhrJgjcLQF",
+            "3DCde23Rb8uBrhrJgjcLQQ",
+            "3DCde23Rb8uBrhrJgjcLQS",
+            "3DCde23Rb8uBrhrJgjcLQT",
+            "3DCde23Rb8uBrhrJgjcLQU",
+            "3DCde23Rb8uBrhrJgjcLQV",
+            "3DCde23Rb8uBrhrJgjcLQm",
+            "3DCde23Rb8uBrhrJgjcLQn",
+            "3DCde23Rb8uBrhrJgjcLQo",
+            "3DCde23Rb8uBrhrJgjcLQr",
+            "3DbdJyICv8GP1HEYzu7WlY"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "60543d81-396d-4c1b-a65c-a6fb236ec07a",
+          "title": "Bottom Elevation Is 0.00 M",
+          "description": "Spaces in Same Building Storey Must Have Same Bottom Elevation\nSpace components whose Bottom Elevation is 0.00 m. Number of components is 11\n",
+          "all_guids": [
+            "1aFRCtje92oh3_jKdNxTM0",
+            "1aFRCtje92oh3_jKdNxTM1",
+            "1aFRCtje92oh3_jKdNxTM2",
+            "1aFRCtje92oh3_jKdNxTM3",
+            "1aFRCtje92oh3_jKdNxTM4",
+            "1aFRCtje92oh3_jKdNxTMP",
+            "1aFRCtje92oh3_jKdNxTMQ",
+            "1aFRCtje92oh3_jKdNxTMR",
+            "1aFRCtje92oh3_jKdNxTMT",
+            "1aFRCtje92oh3_jKdNxTMU",
+            "1aFRCtje92oh3_jKdNxTMV"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM0",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM1",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM2",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM3",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM4",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMP",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMQ",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMR",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMT",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMU",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMV",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "1aFRCtje92oh3_jKdNxTM0",
+            "1aFRCtje92oh3_jKdNxTM1",
+            "1aFRCtje92oh3_jKdNxTM2",
+            "1aFRCtje92oh3_jKdNxTM3",
+            "1aFRCtje92oh3_jKdNxTM4",
+            "1aFRCtje92oh3_jKdNxTMP",
+            "1aFRCtje92oh3_jKdNxTMQ",
+            "1aFRCtje92oh3_jKdNxTMR",
+            "1aFRCtje92oh3_jKdNxTMT",
+            "1aFRCtje92oh3_jKdNxTMU",
+            "1aFRCtje92oh3_jKdNxTMV"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "ee6d6fd3-6687-4486-9906-018b6352fca5",
+          "title": "Bottom Elevation Is 0.00 M",
+          "description": "Spaces in Same Building Storey Must Have Same Bottom Elevation\nSpace components whose Bottom Elevation is 0.00 m. Number of components is 3\n",
+          "all_guids": [
+            "3DbdJyICv8GP1HEYzu7WjO",
+            "3DbdJyICv8GP1HEYzu7WjQ",
+            "3DbdJyICv8GP1HEYzu7Wjo"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjO",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjQ",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjo",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DbdJyICv8GP1HEYzu7WjO",
+            "3DbdJyICv8GP1HEYzu7WjQ",
+            "3DbdJyICv8GP1HEYzu7Wjo"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "45274f77-168f-4f37-9f9a-5071f40ff92f",
+          "title": "Bottom Elevation Is 0.10 M",
+          "description": "Spaces in Same Building Storey Must Have Same Bottom Elevation\nSpace components whose Bottom Elevation is 0.10 m. Number of components is 1\n",
+          "all_guids": [
+            "1aFRCtje92oh3_jKdNxTMS"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMS",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "1aFRCtje92oh3_jKdNxTMS"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "88614809-6c8e-4a0a-ac97-bf096c841956",
+          "title": "Bottom Elevation Is 0.15 M",
+          "description": "Spaces in Same Building Storey Must Have Same Bottom Elevation\nSpace components whose Bottom Elevation is 0.15 m. Number of components is 23\n",
+          "all_guids": [
+            "3DbdJyICv8GP1HEYzu7WjJ",
+            "3DbdJyICv8GP1HEYzu7WjK",
+            "3DbdJyICv8GP1HEYzu7WjP",
+            "3DbdJyICv8GP1HEYzu7WjR",
+            "3DbdJyICv8GP1HEYzu7WjS",
+            "3DbdJyICv8GP1HEYzu7WjT",
+            "3DbdJyICv8GP1HEYzu7WjU",
+            "3DbdJyICv8GP1HEYzu7WjV",
+            "3DbdJyICv8GP1HEYzu7WjW",
+            "3DbdJyICv8GP1HEYzu7WjX",
+            "3DbdJyICv8GP1HEYzu7WjY",
+            "3DbdJyICv8GP1HEYzu7WjZ",
+            "3DbdJyICv8GP1HEYzu7Wja",
+            "3DbdJyICv8GP1HEYzu7Wjb",
+            "3DbdJyICv8GP1HEYzu7Wjc",
+            "3DbdJyICv8GP1HEYzu7Wjd",
+            "3DbdJyICv8GP1HEYzu7Wje",
+            "3DbdJyICv8GP1HEYzu7Wjf",
+            "3DbdJyICv8GP1HEYzu7Wjg",
+            "3DbdJyICv8GP1HEYzu7Wjh",
+            "3DbdJyICv8GP1HEYzu7Wji",
+            "3DbdJyICv8GP1HEYzu7Wjj",
+            "3DbdJyICv8GP1HEYzu7Wjk"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjJ",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjK",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjP",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjR",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjS",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjT",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjU",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjV",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjW",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjX",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjY",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjZ",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wja",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjb",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjc",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjd",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wje",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjf",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjg",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjh",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wji",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjj",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjk",
+              "ifc_type": "IfcSpace"
+            }
+          ],
+          "required_guids": [
+            "3DbdJyICv8GP1HEYzu7WjJ",
+            "3DbdJyICv8GP1HEYzu7WjK",
+            "3DbdJyICv8GP1HEYzu7WjP",
+            "3DbdJyICv8GP1HEYzu7WjR",
+            "3DbdJyICv8GP1HEYzu7WjS",
+            "3DbdJyICv8GP1HEYzu7WjT",
+            "3DbdJyICv8GP1HEYzu7WjU",
+            "3DbdJyICv8GP1HEYzu7WjV",
+            "3DbdJyICv8GP1HEYzu7WjW",
+            "3DbdJyICv8GP1HEYzu7WjX",
+            "3DbdJyICv8GP1HEYzu7WjY",
+            "3DbdJyICv8GP1HEYzu7WjZ",
+            "3DbdJyICv8GP1HEYzu7Wja",
+            "3DbdJyICv8GP1HEYzu7Wjb",
+            "3DbdJyICv8GP1HEYzu7Wjc",
+            "3DbdJyICv8GP1HEYzu7Wjd",
+            "3DbdJyICv8GP1HEYzu7Wje",
+            "3DbdJyICv8GP1HEYzu7Wjf",
+            "3DbdJyICv8GP1HEYzu7Wjg",
+            "3DbdJyICv8GP1HEYzu7Wjh",
+            "3DbdJyICv8GP1HEYzu7Wji",
+            "3DbdJyICv8GP1HEYzu7Wjj",
+            "3DbdJyICv8GP1HEYzu7Wjk"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        }
+      ]
+    },
+    "unallocated_areas": {
+      "rule_code": "Unallocated Areas",
+      "rule_title": "unallocated_areas",
+      "question": "Where in the current IFC model are there unallocated areas (floor area not assigned to any space) that exceed the maximum allowed?",
+      "rule": "Unallocated Areas\nThis rule checks that space geometry and location are correct.",
+      "parameters": "Maximum allowed Unallocated space: 0.50 m2; Return Surrounding Walls",
+      "issues_count": 2,
+      "issues": [
+        {
+          "topic_id": "e530d9c1-7ee0-4b70-bd6f-edf43775d838",
+          "title": "Unallocated Area (4.97 M2)",
+          "description": "Unallocated Areas\nThe unallocated area is 4.97 m2.\n",
+          "all_guids": [
+            "3LF03GdXv2GhSTK1xTZzX0",
+            "3LF03GdXv2GhSTK1xTZzX3",
+            "3LF03GdXv2GhSTK1xTZzXC",
+            "3LF03GdXv2GhSTK1xTZzXD"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzX0",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzX3",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXC",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXD",
+              "ifc_type": "IfcWall"
+            }
+          ],
+          "required_guids": [
+            "3LF03GdXv2GhSTK1xTZzX0",
+            "3LF03GdXv2GhSTK1xTZzX3",
+            "3LF03GdXv2GhSTK1xTZzXC",
+            "3LF03GdXv2GhSTK1xTZzXD"
+          ],
+          "extraction_element": [
+            "IfcColumn",
+            "IfcCurtainWall",
+            "IfcWall",
+            "IfcWallStandardCase"
+          ]
+        },
+        {
+          "topic_id": "3a7794ea-5be9-4471-9e38-dec047dc36e2",
+          "title": "Unallocated Area (4.97 M2)",
+          "description": "Unallocated Areas\nThe unallocated area is 4.97 m2.\n",
+          "all_guids": [
+            "0YVU7tDBX86u6UVVsSmdwG",
+            "0YVU7tDBX86u6UVVsSmdwH",
+            "0YVU7tDBX86u6UVVsSmdwJ",
+            "0YVU7tDBX86u6UVVsSmdwK"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwG",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwH",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwJ",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwK",
+              "ifc_type": "IfcWall"
+            }
+          ],
+          "required_guids": [
+            "0YVU7tDBX86u6UVVsSmdwG",
+            "0YVU7tDBX86u6UVVsSmdwH",
+            "0YVU7tDBX86u6UVVsSmdwJ",
+            "0YVU7tDBX86u6UVVsSmdwK"
+          ],
+          "extraction_element": [
+            "IfcColumn",
+            "IfcCurtainWall",
+            "IfcWall",
+            "IfcWallStandardCase"
+          ]
+        }
+      ]
+    },
+    "305_3_size": {
+      "rule_code": "305.3",
+      "rule_title": "305_3_size",
+      "question": "What spaces in the current IFC model have inaccessible areas?",
+      "rule": "305.3 Size\nThe clear floor or ground space shall be 30 inches (760 mm) minimum by 48 inches (1220 mm) minimum.",
+      "parameters": "Applicable Space Classifications: Balcony, Circulation, Garage, Habitable, Institutional, Lobby, Mercantile, Office, Parking, Production, Refuge, Stair Hall, Workplace",
+      "issues_count": 0,
+      "issues": []
+    },
+    "404_2_5_two_doors_in_series": {
+      "rule_code": "404.2.5",
+      "rule_title": "404_2_5_two_doors_in_series",
+      "question": "What pairs of doors in series in the current IFC model do not have the minimum required distance between them?",
+      "rule": "404.2.5 Two Doors in Series\nDistance between two hinged or pivoted doors in series shall be 48 inches (1220 mm) minimum plus the width of any door swinging into the space.",
+      "parameters": "Space Classification: One space must be Circulation, the other can be any classification (*); Door Defaults: Frame thickness = 0.03 m, Panel thickness = 0.04 m, Threshold height = 0.01 m",
+      "issues_count": 0,
+      "issues": []
+    },
+    "504_2_stair_slab_connection": {
+      "rule_code": "504.2",
+      "rule_title": "504_2_stair_slab_connection",
+      "question": "What stairs in the current IFC model are not properly connected to slabs?",
+      "rule": "504.2 Treads and Risers\nAll stairs shall be connected to slabs.",
+      "parameters": "Stair Classification: Stair*",
+      "issues_count": 0,
+      "issues": []
+    },
+    "504_2_non_uniform_risers_treads": {
+      "rule_code": "504.2",
+      "rule_title": "504_2_non_uniform_risers_treads",
+      "question": "What stairs in the current IFC model have non-uniform riser heights or tread depths?",
+      "rule": "504.2 Treads and Risers\nAll steps on a flight of stairs shall have uniform riser heights and uniform tread depths.",
+      "parameters": "Stair Classification: Stair*",
+      "issues_count": 0,
+      "issues": []
+    },
+    "doors_and_windows": {
+      "rule_code": "BIM Validation: Doors and Windows",
+      "rule_title": "doors_and_windows",
+      "question": "What doors or windows in the current IFC model are not located in the same floor as the wall they are related to, or are orphan doors/windows without a relation to any wall?",
+      "rule": "Doors and Windows\nThis rule checks that doors and windows in the model are located in the same floor as the wall they are related to. The rule checks also that the model doesn't contain any orphan doors or windows (a door or a window, which doesn't have a relation to any wall).",
+      "parameters": "Check Orphan Doors and Windows: True",
+      "issues_count": 0,
+      "issues": []
+    }
+  }
+}

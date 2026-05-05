@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "acc-function-generation"
+version = "0.1.0"
+description = "Reproduction package for the EC3 2026 paper on LLM-agent-generated automated code compliance checking functions for IFC models."
+readme = "README.md"
+requires-python = ">=3.12, <3.13"
+dependencies = [
+    "baml-py==0.218.1",
+    "ifcopenshell>=0.8.2; sys_platform != 'linux' or platform_machine != 'x86_64'",
+    "loguru>=0.7.3",
+    "mlflow>3.5.2",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "psutil>=5.9",
+    "python-dotenv>=1.1.0",
+    "requests>=2.31",
+    "scipy>=1.13",
+    "shapely>=2.0.0",
+    "tiktoken>=0.12.0",
+    "trimesh>=4.0.0",
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "src"]
+
+[tool.ty.rules]
+possibly-missing-attribute = "ignore"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.0.1",
+    "ty>=0.0.1a6",
+]

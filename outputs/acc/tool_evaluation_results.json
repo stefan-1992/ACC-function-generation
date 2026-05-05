@@ -1,0 +1,6447 @@
+{
+  "metadata": {
+    "timestamp": "2026-04-02T08:17:00.679944",
+    "num_tools": 16,
+    "num_models": 4,
+    "models": [
+      "4351",
+      "digital_hub",
+      "samuel_macalister_sample_house",
+      "wbdg_office"
+    ]
+  },
+  "rules": {
+    "304_3_1_circular_space": {
+      "models": {
+        "4351": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 8.0,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "digital_hub": {
+          "predicted": [
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQA",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQn",
+              "type": "IfcSpace"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQA",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQn",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQA",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQn",
+              "type": "IfcSpace"
+            }
+          ],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 7.9,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "samuel_macalister_sample_house": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 10.2,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "wbdg_office": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 7.0,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        }
+      },
+      "aggregated": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "305_3_size": {
+      "models": {
+        "4351": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 6.8,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "digital_hub": {
+          "predicted": [
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQA",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQn",
+              "type": "IfcSpace"
+            }
+          ],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQA",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQn",
+              "type": "IfcSpace"
+            }
+          ],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 8.7,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "samuel_macalister_sample_house": {
+          "predicted": [],
+          "expected": [
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObq",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObq",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 10.1,
+          "fn_context": [
+            {
+              "title": "Space.2.8 : Master Bedroom[206]",
+              "description": "305.3 Size\nSpace.2.8 : Master Bedroom[206] has inaccessible areas.\n",
+              "missed_guids": [
+                {
+                  "guid": "3ch3OBgkrCEw4mDhJ2eObq",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "0lntrd6l1AGwfcnKJK5r3q",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "3ch3OBgkrCEw4mDhJ2eObq",
+                  "type": "IfcSpace"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "wbdg_office": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 7.2,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        }
+      },
+      "aggregated": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "404_2_5_two_doors_in_series": {
+      "models": {
+        "4351": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 7.0,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "digital_hub": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 26.8,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "samuel_macalister_sample_house": {
+          "predicted": [],
+          "expected": [
+            {
+              "guid": "1$p8tACJ938vr1_lKOJJ9g",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "1PDnLIM013wvkZO9Lb4$s7",
+              "type": "IfcDoor"
+            }
+          ],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [
+            {
+              "guid": "1$p8tACJ938vr1_lKOJJ9g",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "1PDnLIM013wvkZO9Lb4$s7",
+              "type": "IfcDoor"
+            }
+          ],
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 10.1,
+          "fn_context": [
+            {
+              "title": "Door.0.2 And Door.0.3",
+              "description": "404.2.5 Two Doors in Series\nDistance between doors is 1.16 m. The minimum distance is 1.22 m. \n",
+              "missed_guids": [
+                {
+                  "guid": "1$p8tACJ938vr1_lKOJJ9g",
+                  "type": "IfcDoor"
+                },
+                {
+                  "guid": "1PDnLIM013wvkZO9Lb4$s7",
+                  "type": "IfcDoor"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "1$p8tACJ938vr1_lKOJJ9g",
+                  "type": "IfcDoor"
+                },
+                {
+                  "guid": "1PDnLIM013wvkZO9Lb4$s7",
+                  "type": "IfcDoor"
+                },
+                {
+                  "guid": "3ch3OBgkrCEw4mDhJ2eOWH",
+                  "type": "IfcSpace"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "wbdg_office": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 7.4,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        }
+      },
+      "aggregated": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "504_2_non_uniform_risers_treads": {
+      "models": {
+        "4351": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 6.8,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nWarning: Skipped 1 stair elements due to missing attributes"
+        },
+        "digital_hub": {
+          "predicted": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwD",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdx$",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXh",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXx",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzjL",
+              "type": "IfcStair"
+            }
+          ],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwD",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdx$",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXh",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXx",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzjL",
+              "type": "IfcStair"
+            }
+          ],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 5,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 6.9,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "samuel_macalister_sample_house": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 9.9,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "wbdg_office": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 6.2,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        }
+      },
+      "aggregated": {
+        "tp": 0,
+        "fp": 5,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "504_2_riser_height": {
+      "models": {
+        "4351": {
+          "predicted": [
+            {
+              "guid": "0zm_RkrLH2tRithg6zqFIz",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "1AMAMzZITBfejW_xu2IBMi",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "2yrvjJLF5DO99bzmxJnJrl",
+              "type": "IfcStair"
+            }
+          ],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [
+            {
+              "guid": "0zm_RkrLH2tRithg6zqFIz",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "1AMAMzZITBfejW_xu2IBMi",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "2yrvjJLF5DO99bzmxJnJrl",
+              "type": "IfcStair"
+            }
+          ],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 6.7,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nWarning: Skipped 1 stair elements due to missing data or errors"
+        },
+        "digital_hub": {
+          "predicted": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwD",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdx$",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXh",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXx",
+              "type": "IfcStair"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdx$",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXx",
+              "type": "IfcStair"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdx$",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXx",
+              "type": "IfcStair"
+            }
+          ],
+          "fp_guids": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwD",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXh",
+              "type": "IfcStair"
+            }
+          ],
+          "fn_guids": [],
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "is_perfect_match": false,
+          "elapsed_seconds": 7.3,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "samuel_macalister_sample_house": {
+          "predicted": [
+            {
+              "guid": "07dHKEjXj6kwcHAxpyAkMS",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "1N_4TwOEH5194SbNmRTDNX",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "2ZlFFrvcbDavSm_g3LjLIe",
+              "type": "IfcStair"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "2ZlFFrvcbDavSm_g3LjLIe",
+              "type": "IfcStair"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "2ZlFFrvcbDavSm_g3LjLIe",
+              "type": "IfcStair"
+            }
+          ],
+          "fp_guids": [
+            {
+              "guid": "07dHKEjXj6kwcHAxpyAkMS",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "1N_4TwOEH5194SbNmRTDNX",
+              "type": "IfcStair"
+            }
+          ],
+          "fn_guids": [],
+          "tp": 1,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "is_perfect_match": false,
+          "elapsed_seconds": 12.8,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "wbdg_office": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 7.9,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        }
+      },
+      "aggregated": {
+        "tp": 3,
+        "fp": 7,
+        "fn": 0,
+        "precision": 0.3,
+        "recall": 1.0,
+        "f1": 0.4615
+      }
+    },
+    "504_2_stair_slab_connection": {
+      "models": {
+        "4351": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 7.3,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "digital_hub": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 6.1,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "samuel_macalister_sample_house": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 7.9,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "wbdg_office": {
+          "predicted": [
+            {
+              "guid": "27dLDsxMX8Sv5rKurGZyJX",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "27dLDsxMX8Sv5rKurGZyoR",
+              "type": "IfcStair"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "27dLDsxMX8Sv5rKurGZyJX",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "27dLDsxMX8Sv5rKurGZyoR",
+              "type": "IfcStair"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "27dLDsxMX8Sv5rKurGZyJX",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "27dLDsxMX8Sv5rKurGZyoR",
+              "type": "IfcStair"
+            }
+          ],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 5.4,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        }
+      },
+      "aggregated": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "504_2_tread_length": {
+      "models": {
+        "4351": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 5.5,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "digital_hub": {
+          "predicted": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwD",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdx$",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXh",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXx",
+              "type": "IfcStair"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwD",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXh",
+              "type": "IfcStair"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwD",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXh",
+              "type": "IfcStair"
+            }
+          ],
+          "fp_guids": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdx$",
+              "type": "IfcStair"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXx",
+              "type": "IfcStair"
+            }
+          ],
+          "fn_guids": [],
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "is_perfect_match": false,
+          "elapsed_seconds": 5.7,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "samuel_macalister_sample_house": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 7.8,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "wbdg_office": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 4.9,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        }
+      },
+      "aggregated": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      }
+    },
+    "clearance_front_of_doors": {
+      "models": {
+        "4351": {
+          "predicted": [],
+          "expected": [
+            {
+              "guid": "2gTG8I4eL6z9beKMqLBe0M",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "3aFPed1ijDewmDm14mfRrH",
+              "type": "IfcDoor"
+            }
+          ],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [
+            {
+              "guid": "2gTG8I4eL6z9beKMqLBe0M",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "3aFPed1ijDewmDm14mfRrH",
+              "type": "IfcDoor"
+            }
+          ],
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 5.5,
+          "fn_context": [
+            {
+              "title": "Slab.2.1 Too Close To Door.1.1 Component",
+              "description": "Clearance in Front of Doors\n- Component Slab.2.1 intersects the required free area with dimensions 1.07 m and 0.15 m.\n",
+              "missed_guids": [
+                {
+                  "guid": "2gTG8I4eL6z9beKMqLBe0M",
+                  "type": "IfcDoor"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "0S4TGKDX5FsvETM2lopwZJ",
+                  "type": "IfcSlab"
+                },
+                {
+                  "guid": "2gTG8I4eL6z9beKMqLBe0M",
+                  "type": "IfcDoor"
+                }
+              ]
+            },
+            {
+              "title": "Wall.2.8 Too Close To Door.2.2 Component",
+              "description": "Clearance in Front of Doors\n- Component Wall.2.8 intersects the required free area with dimensions 0.07 m and 0.05 m.\n",
+              "missed_guids": [
+                {
+                  "guid": "3aFPed1ijDewmDm14mfRrH",
+                  "type": "IfcDoor"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3aFPed1ijDewmDm14mfR5G",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "3aFPed1ijDewmDm14mfRrH",
+                  "type": "IfcDoor"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "digital_hub": {
+          "predicted": [],
+          "expected": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdsz",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwl",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXF",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzYt",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLAS$",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLASv",
+              "type": "IfcDoor"
+            }
+          ],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdsz",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwl",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXF",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzYt",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLAS$",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFLASv",
+              "type": "IfcDoor"
+            }
+          ],
+          "tp": 0,
+          "fp": 0,
+          "fn": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 6.3,
+          "fn_context": [
+            {
+              "title": "Slab.-1.1 Too Close To Door.-1.9 Component",
+              "description": "Clearance in Front of Doors\n- Component Slab.-1.1 intersects the required free area with dimensions 1.00 m and 0.91 m.\n",
+              "missed_guids": [
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzYt",
+                  "type": "IfcDoor"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzYt",
+                  "type": "IfcDoor"
+                },
+                {
+                  "guid": "3LJODRGPbDdfXHXShFLBhv",
+                  "type": "IfcSlab"
+                }
+              ]
+            },
+            {
+              "title": "Slab.-1.1 Too Close To Door.-1.7 Component",
+              "description": "Clearance in Front of Doors\n- Component Slab.-1.1 intersects the required free area with dimensions 1.25 m and 0.91 m.\n",
+              "missed_guids": [
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzXF",
+                  "type": "IfcDoor"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzXF",
+                  "type": "IfcDoor"
+                },
+                {
+                  "guid": "3LJODRGPbDdfXHXShFLBhv",
+                  "type": "IfcSlab"
+                }
+              ]
+            },
+            {
+              "title": "Slab.-1.2 Too Close To Door.-1.18 Component",
+              "description": "Clearance in Front of Doors\n- Component Slab.-1.2 intersects the required free area with dimensions 1.00 m and 0.91 m.\n",
+              "missed_guids": [
+                {
+                  "guid": "0YVU7tDBX86u6UVVsSmdsz",
+                  "type": "IfcDoor"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "0YVU7tDBX86u6UVVsSmdsz",
+                  "type": "IfcDoor"
+                },
+                {
+                  "guid": "3LJODRGPbDdfXHXShFLBXo",
+                  "type": "IfcSlab"
+                }
+              ]
+            },
+            {
+              "title": "Slab.-1.2 Too Close To Door.-1.6 Component",
+              "description": "Clearance in Front of Doors\n- Component Slab.-1.2 intersects the required free area with dimensions 1.25 m and 0.91 m.\n",
+              "missed_guids": [
+                {
+                  "guid": "0YVU7tDBX86u6UVVsSmdwl",
+                  "type": "IfcDoor"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "0YVU7tDBX86u6UVVsSmdwl",
+                  "type": "IfcDoor"
+                },
+                {
+                  "guid": "3LJODRGPbDdfXHXShFLBXo",
+                  "type": "IfcSlab"
+                }
+              ]
+            },
+            {
+              "title": "Slab.0.1, Slab.0.3 Too Close To Door.0.1 Component",
+              "description": "Clearance in Front of Doors\n- Component Slab.0.1 intersects the required free area with dimensions 0.91 m and 0.25 m.<br/>\n- Slab.0.3 intersects the required free area in 2 locations: with dimensions  0.91 m and 0.25 m\n  1.00 m and 0.91 m\n",
+              "missed_guids": [
+                {
+                  "guid": "3LJODRGPbDdfXHXShFLASv",
+                  "type": "IfcDoor"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3LJODRGPbDdfXHXShFLASv",
+                  "type": "IfcDoor"
+                },
+                {
+                  "guid": "3LJODRGPbDdfXHXShFLAxF",
+                  "type": "IfcSlab"
+                },
+                {
+                  "guid": "3LJODRGPbDdfXHXShFLBb7",
+                  "type": "IfcSlab"
+                }
+              ]
+            },
+            {
+              "title": "Slab.0.2, Slab.0.3 Too Close To Door.0.2 Component",
+              "description": "Clearance in Front of Doors\n- Component Slab.0.2 intersects the required free area with dimensions 0.91 m and 0.25 m.<br/>\n- Slab.0.3 intersects the required free area in 2 locations: with dimensions  0.91 m and 0.25 m\n  1.00 m and 0.91 m\n",
+              "missed_guids": [
+                {
+                  "guid": "3LJODRGPbDdfXHXShFLAS$",
+                  "type": "IfcDoor"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3LJODRGPbDdfXHXShFLAS$",
+                  "type": "IfcDoor"
+                },
+                {
+                  "guid": "3LJODRGPbDdfXHXShFLAxF",
+                  "type": "IfcSlab"
+                },
+                {
+                  "guid": "3LJODRGPbDdfXHXShFLBWf",
+                  "type": "IfcSlab"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "samuel_macalister_sample_house": {
+          "predicted": [],
+          "expected": [
+            {
+              "guid": "2wm6PO6TX9IxXwLP21HySo",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "2wm6PO6TX9IxXwLP21HyWr",
+              "type": "IfcDoor"
+            }
+          ],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [
+            {
+              "guid": "2wm6PO6TX9IxXwLP21HySo",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "2wm6PO6TX9IxXwLP21HyWr",
+              "type": "IfcDoor"
+            }
+          ],
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 9.0,
+          "fn_context": [
+            {
+              "title": "Wall.2.30 Too Close To Door.2.1 Component",
+              "description": "Clearance in Front of Doors\n- Component Wall.2.30 intersects the required free area with dimensions 0.85 m and 0.12 m.\n",
+              "missed_guids": [
+                {
+                  "guid": "2wm6PO6TX9IxXwLP21HySo",
+                  "type": "IfcDoor"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "2wm6PO6TX9IxXwLP21HySo",
+                  "type": "IfcDoor"
+                },
+                {
+                  "guid": "2wm6PO6TX9IxXwLP21Hyl3",
+                  "type": "IfcWallStandardCase"
+                }
+              ]
+            },
+            {
+              "title": "Wall.2.30 Too Close To Door.2.2 Component",
+              "description": "Clearance in Front of Doors\n- Component Wall.2.30 intersects the required free area with dimensions 0.85 m and 0.12 m.\n",
+              "missed_guids": [
+                {
+                  "guid": "2wm6PO6TX9IxXwLP21HyWr",
+                  "type": "IfcDoor"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "2wm6PO6TX9IxXwLP21HyWr",
+                  "type": "IfcDoor"
+                },
+                {
+                  "guid": "2wm6PO6TX9IxXwLP21Hyl3",
+                  "type": "IfcWallStandardCase"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "wbdg_office": {
+          "predicted": [],
+          "expected": [
+            {
+              "guid": "1giqnsgvr6uA16isIlsnGp",
+              "type": "IfcDoor"
+            }
+          ],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [
+            {
+              "guid": "1giqnsgvr6uA16isIlsnGp",
+              "type": "IfcDoor"
+            }
+          ],
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 7.2,
+          "fn_context": [
+            {
+              "title": "Sanitary Terminal.0.33.2 Too Close To Door.0.18 Component",
+              "description": "Clearance in Front of Doors\n- Component Sanitary Terminal.0.33.2 intersects the required free area with dimensions 0.16 m and 0.02 m.\n",
+              "missed_guids": [
+                {
+                  "guid": "1giqnsgvr6uA16isIlsnGp",
+                  "type": "IfcDoor"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "0zG59wlnT37e_nm5jeqGJp",
+                  "type": "IfcFlowTerminal"
+                },
+                {
+                  "guid": "1giqnsgvr6uA16isIlsnGp",
+                  "type": "IfcDoor"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        }
+      },
+      "aggregated": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "doors_and_windows": {
+      "models": {
+        "4351": {
+          "predicted": [
+            {
+              "guid": "0Y750fYpD0FwowATjAsR7u",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "0wgESE2Yb7g8PPk_szuqQW",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "1Vp_ZIf01ANQz9mYpe1Peb",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "2SqDm2VurA4wpcRwks3Xlh",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "2gTG8I4eL6z9beKMqLBe0M",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "2gTG8I4eL6z9beKMqLBe0q",
+              "type": "IfcDoor"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "0Y750fYpD0FwowATjAsR7u",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "0wgESE2Yb7g8PPk_szuqQW",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "1Vp_ZIf01ANQz9mYpe1Peb",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "2SqDm2VurA4wpcRwks3Xlh",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "2gTG8I4eL6z9beKMqLBe0M",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "2gTG8I4eL6z9beKMqLBe0q",
+              "type": "IfcDoor"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "0Y750fYpD0FwowATjAsR7u",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "0wgESE2Yb7g8PPk_szuqQW",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "1Vp_ZIf01ANQz9mYpe1Peb",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "2SqDm2VurA4wpcRwks3Xlh",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "2gTG8I4eL6z9beKMqLBe0M",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "2gTG8I4eL6z9beKMqLBe0q",
+              "type": "IfcDoor"
+            }
+          ],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 6.4,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "digital_hub": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 5.7,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "samuel_macalister_sample_house": {
+          "predicted": [
+            {
+              "guid": "12QTT5rufCoeOFfLiN060S",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "12QTT5rufCoeOFfLiN06FB",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oBQ8",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oBQ9",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oBQE",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oBQF",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oD2l",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oD4T",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oD5Q",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oDQ8",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "2wm6PO6TX9IxXwLP21HySo",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "2wm6PO6TX9IxXwLP21HyWr",
+              "type": "IfcDoor"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "12QTT5rufCoeOFfLiN060S",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "12QTT5rufCoeOFfLiN06FB",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oBQ8",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oBQ9",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oBQE",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oBQF",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oD2l",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oD4T",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oD5Q",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oDQ8",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "2wm6PO6TX9IxXwLP21HySo",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "2wm6PO6TX9IxXwLP21HyWr",
+              "type": "IfcDoor"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "12QTT5rufCoeOFfLiN060S",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "12QTT5rufCoeOFfLiN06FB",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oBQ8",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oBQ9",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oBQE",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oBQF",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oD2l",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oD4T",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oD5Q",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "20nhVaBTTAJguMI9o6oDQ8",
+              "type": "IfcWindow"
+            },
+            {
+              "guid": "2wm6PO6TX9IxXwLP21HySo",
+              "type": "IfcDoor"
+            },
+            {
+              "guid": "2wm6PO6TX9IxXwLP21HyWr",
+              "type": "IfcDoor"
+            }
+          ],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 8.3,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "wbdg_office": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 5.6,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        }
+      },
+      "aggregated": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "large_spaces_more_than_one_door": {
+      "models": {
+        "4351": {
+          "predicted": [],
+          "expected": [
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihi",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihs",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihy",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihi",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihs",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihy",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 5.9,
+          "fn_context": [
+            {
+              "title": "Space.0.2 : 1st Floor[4]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "2tMe7qG7n4XhDG_TV6Qihi",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "2tMe7qG7n4XhDG_TV6Qihi",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.1.1 : 2nd Floor[5]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "2tMe7qG7n4XhDG_TV6Qihs",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "2tMe7qG7n4XhDG_TV6Qihs",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.2.1 : 3rd Floor[8]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "2tMe7qG7n4XhDG_TV6Qihy",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "2tMe7qG7n4XhDG_TV6Qihy",
+                  "type": "IfcSpace"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nWarning: Skipped 2 spaces with missing/small area, 0 spaces with excluded classifications"
+        },
+        "digital_hub": {
+          "predicted": [],
+          "expected": [
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ0",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ6",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjX",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wje",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ0",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ6",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjX",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wje",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 5.7,
+          "fn_context": [
+            {
+              "title": "Space.-1.1 : Vr/ar Lab[1-11]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQ2",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQ2",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.-1.10 : Eingangsbereich / Flur[1-1]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQU",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQU",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.-1.12 : Open Workspace Eg[1-7]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQ6",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQ6",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.-1.2 : Veranstaltungsraum[1-12]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQ3",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQ3",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.-1.5 : Cafeteria[1-2]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQ0",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQ0",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.-2.4 : Flur - Ug[0-1]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "1aFRCtje92oh3_jKdNxTM3",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "1aFRCtje92oh3_jKdNxTM3",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.-2.6 : Heizzentrale[0-5]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "1aFRCtje92oh3_jKdNxTMU",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "1aFRCtje92oh3_jKdNxTMU",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.-2.9 : Rlt-raum[0-10]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "1aFRCtje92oh3_jKdNxTMQ",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "1aFRCtje92oh3_jKdNxTMQ",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.0.12 : Open Workspace 2[2-7]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "3DbdJyICv8GP1HEYzu7WjX",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3DbdJyICv8GP1HEYzu7WjX",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.0.24 : Seminarraum Groß - Teilbar[2-17]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "3DbdJyICv8GP1HEYzu7Wje",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3DbdJyICv8GP1HEYzu7Wje",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.0.5 : Flur - Og[2-1]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "3DbdJyICv8GP1HEYzu7WjQ",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3DbdJyICv8GP1HEYzu7WjQ",
+                  "type": "IfcSpace"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nWarning: Skipped 64 spaces with missing/small area, 0 spaces with excluded classifications"
+        },
+        "samuel_macalister_sample_house": {
+          "predicted": [],
+          "expected": [
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOZ3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOci",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOZ3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOci",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 8.1,
+          "fn_context": [
+            {
+              "title": "Space.0.2 : Living[106]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "3ch3OBgkrCEw4mDhJ2eOZ3",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3ch3OBgkrCEw4mDhJ2eOZ3",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.0.4 : Kitchen & Dining[101]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "3ch3OBgkrCEw4mDhJ2eOci",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3ch3OBgkrCEw4mDhJ2eOci",
+                  "type": "IfcSpace"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nWarning: Skipped 14 spaces with missing/small area, 0 spaces with excluded classifications"
+        },
+        "wbdg_office": {
+          "predicted": [
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3j",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmr",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqXB",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqXH",
+              "type": "IfcSpace"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3j",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3k",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCR",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmr",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtD",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqXB",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqYC",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3j",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmr",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqXB",
+              "type": "IfcSpace"
+            }
+          ],
+          "fp_guids": [
+            {
+              "guid": "06njXbG3HC4RydTXssDqXH",
+              "type": "IfcSpace"
+            }
+          ],
+          "fn_guids": [
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3k",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCR",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtD",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqYC",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp": 4,
+          "fp": 1,
+          "fn": 5,
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "f1": 0.5714285714285714,
+          "is_perfect_match": false,
+          "elapsed_seconds": 5.3,
+          "fn_context": [
+            {
+              "title": "Space.0.13 : Scif Open Office[143]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "04Sq57eS5FffNezn2ilgC3",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "04Sq57eS5FffNezn2ilgC3",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.0.21 : Noc[158]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "04Sq57eS5FffNezn2ilg3k",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "04Sq57eS5FffNezn2ilg3k",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.0.5 : Boc[151]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "04Sq57eS5FffNezn2ilgCR",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "04Sq57eS5FffNezn2ilgCR",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.0.50 : Corridor[121]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "04Sq57eS5FffNezn2ilgtD",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "04Sq57eS5FffNezn2ilgtD",
+                  "type": "IfcSpace"
+                }
+              ]
+            },
+            {
+              "title": "Space.1.19 : Corridor[201]: Count (0) Of The Components Does Not Match The Requirement: ≥ 2",
+              "description": "Large Spaces Have to Have More than One Door\nCount (0) of the components does not match the requirement: ≥ 2.\n",
+              "missed_guids": [
+                {
+                  "guid": "06njXbG3HC4RydTXssDqYC",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "06njXbG3HC4RydTXssDqYC",
+                  "type": "IfcSpace"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nWarning: Skipped 84 spaces with missing/small area, 0 spaces with excluded classifications"
+        }
+      },
+      "aggregated": {
+        "tp": 4,
+        "fp": 1,
+        "fn": 21,
+        "precision": 0.8,
+        "recall": 0.16,
+        "f1": 0.2667
+      }
+    },
+    "slab_thickness": {
+      "models": {
+        "4351": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 5.6,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nWarning: Skipped 2 elements due to missing or invalid thickness data"
+        },
+        "digital_hub": {
+          "predicted": [],
+          "expected": [
+            {
+              "guid": "3A8hY1UoD7JhnLeZeDyU2J",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFL93Z",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFL9C6",
+              "type": "IfcSlab"
+            }
+          ],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [
+            {
+              "guid": "3A8hY1UoD7JhnLeZeDyU2J",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFL93Z",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "3LJODRGPbDdfXHXShFL9C6",
+              "type": "IfcSlab"
+            }
+          ],
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 5.9,
+          "fn_context": [
+            {
+              "title": "Wrong Value Of Property - Thickness: 0.00 M",
+              "description": "Slab Thickness\nSlab component(s) have wrong value. The actual value of Property: Thickness is 0.00 m. ≥ 0.03 m.\n",
+              "missed_guids": [
+                {
+                  "guid": "3A8hY1UoD7JhnLeZeDyU2J",
+                  "type": "IfcSlab"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3A8hY1UoD7JhnLeZeDyU2J",
+                  "type": "IfcSlab"
+                }
+              ]
+            },
+            {
+              "title": "Wrong Value Of Property - Thickness: 0.00 M",
+              "description": "Slab Thickness\nSlab component(s) have wrong value. The actual value of Property: Thickness is 0.00 m. ≥ 0.03 m.\n",
+              "missed_guids": [
+                {
+                  "guid": "3LJODRGPbDdfXHXShFL93Z",
+                  "type": "IfcSlab"
+                },
+                {
+                  "guid": "3LJODRGPbDdfXHXShFL9C6",
+                  "type": "IfcSlab"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3LJODRGPbDdfXHXShFL93Z",
+                  "type": "IfcSlab"
+                },
+                {
+                  "guid": "3LJODRGPbDdfXHXShFL9C6",
+                  "type": "IfcSlab"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nWarning: Skipped 23 elements due to missing or invalid thickness data"
+        },
+        "samuel_macalister_sample_house": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 8.1,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nWarning: Skipped 12 elements due to missing or invalid thickness data"
+        },
+        "wbdg_office": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 5.3,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nWarning: Skipped 2 elements due to missing or invalid thickness data"
+        }
+      },
+      "aggregated": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "slabs_guarded_against_falling": {
+      "models": {
+        "4351": {
+          "predicted": [
+            {
+              "guid": "1hAh06h0j91fTiXt6BkbAv",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "1rJwPna6j36Ryf9BeRhyi1",
+              "type": "IfcSlab"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "0S4TGKDX5FsvETM2lopwZJ",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "1hAh06h0j91fTiXt6BkbAv",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "3iAO9JyKfEt9Ta5BddcDnh",
+              "type": "IfcSlab"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "1hAh06h0j91fTiXt6BkbAv",
+              "type": "IfcSlab"
+            }
+          ],
+          "fp_guids": [
+            {
+              "guid": "1rJwPna6j36Ryf9BeRhyi1",
+              "type": "IfcSlab"
+            }
+          ],
+          "fn_guids": [
+            {
+              "guid": "0S4TGKDX5FsvETM2lopwZJ",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "3iAO9JyKfEt9Ta5BddcDnh",
+              "type": "IfcSlab"
+            }
+          ],
+          "tp": 1,
+          "fp": 1,
+          "fn": 2,
+          "precision": 0.5,
+          "recall": 0.3333333333333333,
+          "f1": 0.4,
+          "is_perfect_match": false,
+          "elapsed_seconds": 22.2,
+          "fn_context": [
+            {
+              "title": "Slab.1.2",
+              "description": "Slabs must be Guarded against Falling\nSlab.1.2 has barriers that are too low. The required height of a barrier is 1.00 m, and the height in the model is 0.91 m.\n",
+              "missed_guids": [
+                {
+                  "guid": "3iAO9JyKfEt9Ta5BddcDnh",
+                  "type": "IfcSlab"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "05IUfpHsL9BgFcXObHJJxD",
+                  "type": "IfcMember"
+                },
+                {
+                  "guid": "0QunSioVvB2xY3ux28I6JO",
+                  "type": "IfcMember"
+                },
+                {
+                  "guid": "1AMAMzZITBfejW_xu2IBMi",
+                  "type": "IfcStair"
+                },
+                {
+                  "guid": "1AMAMzZITBfejW_xu2IB_D",
+                  "type": "IfcRailing"
+                },
+                {
+                  "guid": "2t7Cp302P04g8y50Ws9Abn",
+                  "type": "IfcStairFlight"
+                },
+                {
+                  "guid": "3PaccedUL48Q9C0HOcrtmk",
+                  "type": "IfcRailing"
+                },
+                {
+                  "guid": "3iAO9JyKfEt9Ta5BddcDnh",
+                  "type": "IfcSlab"
+                }
+              ]
+            },
+            {
+              "title": "Slab.2.1",
+              "description": "Slabs must be Guarded against Falling\nSlab.2.1 has barriers that are too low. The required height of a barrier is 1.00 m, and the height in the model is 0.59 m.\n",
+              "missed_guids": [
+                {
+                  "guid": "0S4TGKDX5FsvETM2lopwZJ",
+                  "type": "IfcSlab"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "0S4TGKDX5FsvETM2lopwZJ",
+                  "type": "IfcSlab"
+                },
+                {
+                  "guid": "0zm_RkrLH2tRithg6zqEqi",
+                  "type": "IfcRailing"
+                },
+                {
+                  "guid": "0zm_RkrLH2tRithg6zqEsr",
+                  "type": "IfcRailing"
+                },
+                {
+                  "guid": "0zm_RkrLH2tRithg6zqFIz",
+                  "type": "IfcStair"
+                },
+                {
+                  "guid": "2rY6ZB_FT3bRLgI3yFLROE",
+                  "type": "IfcWall"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "digital_hub": {
+          "predicted": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdw3",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "0qHt$K$J1CDgKrHmzIgbUy",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "3A8hY1UoD7JhnLeZeDyU2J",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "3BmeJtEDj3AQO77Os2w6ld",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXT",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzjV",
+              "type": "IfcSlab"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "3BmeJtEDj3AQO77Os2w6ld",
+              "type": "IfcSlab"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "3BmeJtEDj3AQO77Os2w6ld",
+              "type": "IfcSlab"
+            }
+          ],
+          "fp_guids": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdw3",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "0qHt$K$J1CDgKrHmzIgbUy",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "3A8hY1UoD7JhnLeZeDyU2J",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXT",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzjV",
+              "type": "IfcSlab"
+            }
+          ],
+          "fn_guids": [],
+          "tp": 1,
+          "fp": 5,
+          "fn": 0,
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "f1": 0.2857142857142857,
+          "is_perfect_match": false,
+          "elapsed_seconds": 82.1,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "samuel_macalister_sample_house": {
+          "predicted": [
+            {
+              "guid": "0LKJKCHUL1kBtnlFXddz6a",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "0NWseyvsH7_gBW225aGtZP",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "1UXnAYut94jfvp2gf33JX9",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "1ypci01sD9aQpE0S$W9jFF",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "3Pf5WxDcT7yf4sAHDxknUs",
+              "type": "IfcSlab"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "0NWseyvsH7_gBW225aGtZP",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "1cCK8nA61FduUezO75i8dB",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "38BWtPCUX0VgAKmmGnoLQm",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "38BWtPCUX0VgAKmmGnoLQm",
+              "type": "IfcSlab"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "0NWseyvsH7_gBW225aGtZP",
+              "type": "IfcSlab"
+            }
+          ],
+          "fp_guids": [
+            {
+              "guid": "0LKJKCHUL1kBtnlFXddz6a",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "1UXnAYut94jfvp2gf33JX9",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "1ypci01sD9aQpE0S$W9jFF",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "3Pf5WxDcT7yf4sAHDxknUs",
+              "type": "IfcSlab"
+            }
+          ],
+          "fn_guids": [
+            {
+              "guid": "1cCK8nA61FduUezO75i8dB",
+              "type": "IfcSlab"
+            },
+            {
+              "guid": "38BWtPCUX0VgAKmmGnoLQm",
+              "type": "IfcSlab"
+            }
+          ],
+          "tp": 1,
+          "fp": 4,
+          "fn": 2,
+          "precision": 0.2,
+          "recall": 0.3333333333333333,
+          "f1": 0.25,
+          "is_perfect_match": false,
+          "elapsed_seconds": 83.0,
+          "fn_context": [
+            {
+              "title": "Slab.0.3",
+              "description": "Slabs must be Guarded against Falling\nSlab.0.3 has barriers that are too low. The required height of a barrier is 1.00 m, and the height in the model is 0.79 m.\n",
+              "missed_guids": [
+                {
+                  "guid": "1cCK8nA61FduUezO75i8dB",
+                  "type": "IfcSlab"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "0H7vgQcNjEo8efFHzwVpwh",
+                  "type": "IfcBuildingElementProxy"
+                },
+                {
+                  "guid": "1$p8tACJ938vr1_lKOJJ0t",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "1PDnLIM013wvkZO9Lb4$GV",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "1PDnLIM013wvkZO9Lb4$j_",
+                  "type": "IfcCurtainWall"
+                },
+                {
+                  "guid": "1PDnLIM013wvkZO9Lb4$wc",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "1RUi90wQT3ihQ$96bMNGiu",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "1RUi90wQT3ihQ$96bMNGvH",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "1cCK8nA61FduUezO75i8dB",
+                  "type": "IfcSlab"
+                },
+                {
+                  "guid": "1oPutv5ADAxgWEbAZbN6Wv",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "29jzdd0Ab5sOIOupfzx0h8",
+                  "type": "IfcBuildingElementProxy"
+                },
+                {
+                  "guid": "29jzdd0Ab5sOIOupfzx1Ur",
+                  "type": "IfcBuildingElementProxy"
+                },
+                {
+                  "guid": "29jzdd0Ab5sOIOupfzx2y0",
+                  "type": "IfcBuildingElementProxy"
+                },
+                {
+                  "guid": "2OulbipBrAkwQNv_KJRUYY",
+                  "type": "IfcCurtainWall"
+                },
+                {
+                  "guid": "2OulbipBrAkwQNv_KJRUgr",
+                  "type": "IfcCurtainWall"
+                },
+                {
+                  "guid": "2ZlFFrvcbDavSm_g3LjLIb",
+                  "type": "IfcStairFlight"
+                },
+                {
+                  "guid": "2ZlFFrvcbDavSm_g3LjLIe",
+                  "type": "IfcStair"
+                },
+                {
+                  "guid": "2hD3j_DmLBXxhCCy1gOWVy",
+                  "type": "IfcCurtainWall"
+                },
+                {
+                  "guid": "2pfAHb2EL46hq_sMVbImEh",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "38NblWsDL1I8DljLvn67Sd",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "3NtsDuzRb1WReLiDQX$2CA",
+                  "type": "IfcCurtainWall"
+                },
+                {
+                  "guid": "3Yxgiuz3TDpeHhosGP5a_d",
+                  "type": "IfcColumn"
+                },
+                {
+                  "guid": "3lLx0gNe59vvExhby0Bff1",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "3rPRxvVIT7WRZKOFIc3wXL",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "3vi8Xy_cHA1R$gUoZ0tZjz",
+                  "type": "IfcBuildingElementProxy"
+                }
+              ]
+            },
+            {
+              "title": "Slab.2.3",
+              "description": "Slabs must be Guarded against Falling\nSlab.2.3 has adjacent landing components that are too far below. The maximum allowed drop is 0.50 m, and the height in the model is 1.20 m.\n",
+              "missed_guids": [
+                {
+                  "guid": "38BWtPCUX0VgAKmmGnoLQm",
+                  "type": "IfcSlab"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "38BWtPCUX0VgAKmmGnoLQm",
+                  "type": "IfcSlab"
+                },
+                {
+                  "guid": "3lIj7B0LnBjf0mvxk2zve8",
+                  "type": "IfcSite"
+                }
+              ]
+            },
+            {
+              "title": "Slab.2.3",
+              "description": "Slabs must be Guarded against Falling\nSlab.2.3 is missing a barrier/barriers.\n",
+              "missed_guids": [
+                {
+                  "guid": "38BWtPCUX0VgAKmmGnoLQm",
+                  "type": "IfcSlab"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "38BWtPCUX0VgAKmmGnoLQm",
+                  "type": "IfcSlab"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "wbdg_office": {
+          "predicted": [
+            {
+              "guid": "1Cckmc_QjEFAHHQ3e8qDFi",
+              "type": "IfcSlab"
+            }
+          ],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [
+            {
+              "guid": "1Cckmc_QjEFAHHQ3e8qDFi",
+              "type": "IfcSlab"
+            }
+          ],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 11.0,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        }
+      },
+      "aggregated": {
+        "tp": 3,
+        "fp": 11,
+        "fn": 4,
+        "precision": 0.2143,
+        "recall": 0.4286,
+        "f1": 0.2857
+      }
+    },
+    "space_validation_inside": {
+      "models": {
+        "4351": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 7.2,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "digital_hub": {
+          "predicted": [
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjQ",
+              "type": "IfcSpace"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMP",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMR",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQE",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQr",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjO",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjo",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjQ",
+              "type": "IfcSpace"
+            }
+          ],
+          "fp_guids": [],
+          "fn_guids": [
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMP",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMR",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQE",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQr",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjO",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjo",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 9,
+          "precision": 1.0,
+          "recall": 0.1,
+          "f1": 0.18181818181818182,
+          "is_perfect_match": false,
+          "elapsed_seconds": 21.3,
+          "fn_context": [
+            {
+              "title": "Space.-1.22 : Treppenhaus West - Eg[1-19]",
+              "description": "Space Validation\n- Components Slab.-1.1.1 are inside the space.\n- Space intersects with Slab.-1.2 and Slab.0.5. The intersection area is 16.34 m2.\n\n",
+              "missed_guids": [
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQr",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "0YVU7tDBX86u6UVVsSmdw3",
+                  "type": "IfcSlab"
+                },
+                {
+                  "guid": "0YVU7tDBX86u6UVVsSmdwD",
+                  "type": "IfcStair"
+                },
+                {
+                  "guid": "3BmeJtEDj3AQO77Os2w6ZR",
+                  "type": "IfcSlab"
+                },
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQr",
+                  "type": "IfcSpace"
+                },
+                {
+                  "guid": "3LJODRGPbDdfXHXShFLBXo",
+                  "type": "IfcSlab"
+                }
+              ]
+            },
+            {
+              "title": "Space.-1.19 : Treppenhaus Ost - Eg[1-17]",
+              "description": "Space Validation\n- Components Slab.-1.2.1 are inside the space.\n- Space intersects with Slab.-1.1 and Slab.0.5. The intersection area is 16.34 m2.\n\n",
+              "missed_guids": [
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQE",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3BmeJtEDj3AQO77Os2w6ZR",
+                  "type": "IfcSlab"
+                },
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQE",
+                  "type": "IfcSpace"
+                },
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzXT",
+                  "type": "IfcSlab"
+                },
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzXh",
+                  "type": "IfcStair"
+                },
+                {
+                  "guid": "3LJODRGPbDdfXHXShFLBhv",
+                  "type": "IfcSlab"
+                }
+              ]
+            },
+            {
+              "title": "Space.-1.10 : Eingangsbereich / Flur[1-1]",
+              "description": "Space Validation\n- Components Slab.-1.3.1 are inside the space.\n- Space intersects with Slab.0.5 and Wall.-1.61. The intersection area is 458.92 m2.\n- Space perimeter is not totally aligned with bounding components. The total length of these segments is 5.92 m.\n\n",
+              "missed_guids": [
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQU",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "12bPoIwbv0tBGfPfnvCUq4",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "3BmeJtEDj3AQO77Os2w6ZR",
+                  "type": "IfcSlab"
+                },
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQU",
+                  "type": "IfcSpace"
+                },
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzjL",
+                  "type": "IfcStair"
+                },
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzjV",
+                  "type": "IfcSlab"
+                }
+              ]
+            },
+            {
+              "title": "Space.-2.10 : Treppenhaus West - Ug[0-12]",
+              "description": "Space Validation\n- Components Slab.-2.1.1 are inside the space.\n- Space intersects with Slab.-1.5. The intersection area is 8.98 m2.\n\n",
+              "missed_guids": [
+                {
+                  "guid": "1aFRCtje92oh3_jKdNxTMP",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "0YVU7tDBX86u6UVVsSmdx$",
+                  "type": "IfcStair"
+                },
+                {
+                  "guid": "0YVU7tDBX86u6UVVsSmdxr",
+                  "type": "IfcSlab"
+                },
+                {
+                  "guid": "1aFRCtje92oh3_jKdNxTMP",
+                  "type": "IfcSpace"
+                },
+                {
+                  "guid": "3LJODRGPbDdfXHXShFL8tL",
+                  "type": "IfcSlab"
+                }
+              ]
+            },
+            {
+              "title": "Space.-2.12 : Treppenhaus Ost - Ug[0-11]",
+              "description": "Space Validation\n- Components Slab.-2.2.1 are inside the space.\n- Space intersects with Slab.-1.5. The intersection area is 8.98 m2.\n\n",
+              "missed_guids": [
+                {
+                  "guid": "1aFRCtje92oh3_jKdNxTMR",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "1aFRCtje92oh3_jKdNxTMR",
+                  "type": "IfcSpace"
+                },
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzXj",
+                  "type": "IfcSlab"
+                },
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzXx",
+                  "type": "IfcStair"
+                },
+                {
+                  "guid": "3LJODRGPbDdfXHXShFL8tL",
+                  "type": "IfcSlab"
+                }
+              ]
+            },
+            {
+              "title": "Space.0.26 : Treppenhaus Ost - Og[2-26]",
+              "description": "Space Validation\n- Components Slab.0.1 are inside the space.\n\n",
+              "missed_guids": [
+                {
+                  "guid": "3DbdJyICv8GP1HEYzu7Wjo",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3DbdJyICv8GP1HEYzu7Wjo",
+                  "type": "IfcSpace"
+                },
+                {
+                  "guid": "3LJODRGPbDdfXHXShFLBb7",
+                  "type": "IfcSlab"
+                }
+              ]
+            },
+            {
+              "title": "Space.0.7 : Treppenhaus West - Og[2-25]",
+              "description": "Space Validation\n- Components Slab.0.2 are inside the space.\n\n",
+              "missed_guids": [
+                {
+                  "guid": "3DbdJyICv8GP1HEYzu7WjO",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3DbdJyICv8GP1HEYzu7WjO",
+                  "type": "IfcSpace"
+                },
+                {
+                  "guid": "3LJODRGPbDdfXHXShFLBWf",
+                  "type": "IfcSlab"
+                }
+              ]
+            },
+            {
+              "title": "Space.-1.25 : Wc Damen West - Eg[1-15]",
+              "description": "Space Validation\n- Components Wall.-1.19 are inside the space.\n- Space intersects with Wall.-1.53. The intersection area is 0.17 m2.\n- Space perimeter is not totally aligned with bounding components. The total length of these segments is 1.41 m.\n\n",
+              "missed_guids": [
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQV",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "1f8xgw5JXATObUegeSYZe0",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQV",
+                  "type": "IfcSpace"
+                },
+                {
+                  "guid": "3QqcDduqPAKPdXx7VmKQHt",
+                  "type": "IfcWall"
+                }
+              ]
+            },
+            {
+              "title": "Space.-1.11 : Wc Damen Ost - Eg[13]",
+              "description": "Space Validation\n- Components Wall.-1.51 and Wall.-1.65 are inside the space.\n- Space perimeter is not totally aligned with bounding components. The total length of these segments is 1.41 m.\n\n",
+              "missed_guids": [
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQQ",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "1f8xgw5JXATObUegeSYZBU",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "1f8xgw5JXATObUegeSYdES",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "3DCde23Rb8uBrhrJgjcLQQ",
+                  "type": "IfcSpace"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "samuel_macalister_sample_house": {
+          "predicted": [],
+          "expected": [
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOZ3",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOZ3",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 9.8,
+          "fn_context": [
+            {
+              "title": "Space.0.2 : Living[106]",
+              "description": "Space Validation\n- Components Roof.1.1.1 and Slab.1.1.1 are inside the space.\n- Space doesn't touch slab, roof, or space surface below itself at all.\n\n",
+              "missed_guids": [
+                {
+                  "guid": "3ch3OBgkrCEw4mDhJ2eOZ3",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "0LKJKCHUL1kBtnlFfddz6a",
+                  "type": "IfcRoof"
+                },
+                {
+                  "guid": "1N_4TwOEH5194SbNmRTDH0",
+                  "type": "IfcSlab"
+                },
+                {
+                  "guid": "3ch3OBgkrCEw4mDhJ2eOZ3",
+                  "type": "IfcSpace"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "wbdg_office": {
+          "predicted": [
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC_",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt8",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDq$2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqW$",
+              "type": "IfcSpace"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC_",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgrW",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt8",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqYd",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqYj",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC_",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt8",
+              "type": "IfcSpace"
+            }
+          ],
+          "fp_guids": [
+            {
+              "guid": "06njXbG3HC4RydTXssDq$2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqW$",
+              "type": "IfcSpace"
+            }
+          ],
+          "fn_guids": [
+            {
+              "guid": "04Sq57eS5FffNezn2ilgrW",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqYd",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqYj",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp": 2,
+          "fp": 2,
+          "fn": 4,
+          "precision": 0.5,
+          "recall": 0.3333333333333333,
+          "f1": 0.4,
+          "is_perfect_match": false,
+          "elapsed_seconds": 8.9,
+          "fn_context": [
+            {
+              "title": "Space.0.47 : Mens Rr[135]",
+              "description": "Space Validation\n- Components Wall.0.10, Wall.0.4, Wall.0.5, Wall.0.6, and Wall.0.7 are inside the space.\n- Space doesn't touch slab, roof, or space surface below itself at all.\n\n",
+              "missed_guids": [
+                {
+                  "guid": "04Sq57eS5FffNezn2ilgsV",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "04Sq57eS5FffNezn2ilgsV",
+                  "type": "IfcSpace"
+                },
+                {
+                  "guid": "1giqnsgvr6uA16isIlsn_B",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "1giqnsgvr6uA16isIlsnuJ",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "1giqnsgvr6uA16isIlsnuk",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "27dLDsxMX8Sv5rKurGZzHv",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "27dLDsxMX8Sv5rKurGZzI4",
+                  "type": "IfcWallStandardCase"
+                }
+              ]
+            },
+            {
+              "title": "Space.0.33 : Womens Rr[136]",
+              "description": "Space Validation\n- Components Wall.0.11, Wall.0.17, and Wall.0.18 are inside the space.\n- Space doesn't touch slab, roof, or space surface below itself at all.\n\n",
+              "missed_guids": [
+                {
+                  "guid": "04Sq57eS5FffNezn2ilgrW",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "04Sq57eS5FffNezn2ilgrW",
+                  "type": "IfcSpace"
+                },
+                {
+                  "guid": "1giqnsgvr6uA16isIlsm2j",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "1giqnsgvr6uA16isIlsm3v",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "1giqnsgvr6uA16isIlsnzo",
+                  "type": "IfcWallStandardCase"
+                }
+              ]
+            },
+            {
+              "title": "Space.1.9 : Mens Rr[209]",
+              "description": "Space Validation\n- Components Wall.1.131, Wall.1.142, and Wall.1.143 are inside the space.\n- Space doesn't touch slab, roof, or space surface below itself at all.\n\n",
+              "missed_guids": [
+                {
+                  "guid": "06njXbG3HC4RydTXssDqYj",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "06njXbG3HC4RydTXssDqYj",
+                  "type": "IfcSpace"
+                },
+                {
+                  "guid": "27dLDsxMX8Sv5rKurGZzlx",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "27dLDsxMX8Sv5rKurGZzuO",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "27dLDsxMX8Sv5rKurGZzuP",
+                  "type": "IfcWallStandardCase"
+                }
+              ]
+            },
+            {
+              "title": "Space.1.8 : Womens Rr[207]",
+              "description": "Space Validation\n- Components Wall.1.148 and Wall.1.149 are inside the space.\n- Space doesn't touch slab, roof, or space surface below itself at all.\n\n",
+              "missed_guids": [
+                {
+                  "guid": "06njXbG3HC4RydTXssDqYd",
+                  "type": "IfcSpace"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "06njXbG3HC4RydTXssDqYd",
+                  "type": "IfcSpace"
+                },
+                {
+                  "guid": "27dLDsxMX8Sv5rKurGZzpI",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "27dLDsxMX8Sv5rKurGZzpJ",
+                  "type": "IfcWallStandardCase"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        }
+      },
+      "aggregated": {
+        "tp": 3,
+        "fp": 2,
+        "fn": 14,
+        "precision": 0.6,
+        "recall": 0.1765,
+        "f1": 0.2727
+      }
+    },
+    "space_validation_intersect": {
+      "models": {
+        "4351": {
+          "predicted": [
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qih_",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihh",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihi",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihs",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihv",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihy",
+              "type": "IfcSpace"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihi",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihs",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihy",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihi",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihs",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihy",
+              "type": "IfcSpace"
+            }
+          ],
+          "fp_guids": [
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qih_",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihh",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2tMe7qG7n4XhDG_TV6Qihv",
+              "type": "IfcSpace"
+            }
+          ],
+          "fn_guids": [],
+          "tp": 3,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "is_perfect_match": false,
+          "elapsed_seconds": 6.4,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "digital_hub": {
+          "predicted": [
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMP",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ0",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ5",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ8",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQF",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQT",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQm",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQo",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjJ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjK",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjO",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjP",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjR",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjc",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjg",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjh",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjj",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjk",
+              "type": "IfcSpace"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQT",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjJ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjK",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjj",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjk",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQT",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjJ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjK",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjj",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjk",
+              "type": "IfcSpace"
+            }
+          ],
+          "fp_guids": [
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMP",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ0",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ5",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ8",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQF",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQm",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQo",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjO",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjP",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjR",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjc",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjg",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjh",
+              "type": "IfcSpace"
+            }
+          ],
+          "fn_guids": [],
+          "tp": 6,
+          "fp": 21,
+          "fn": 0,
+          "precision": 0.2222222222222222,
+          "recall": 1.0,
+          "f1": 0.3636363636363636,
+          "is_perfect_match": false,
+          "elapsed_seconds": 20.3,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "samuel_macalister_sample_house": {
+          "predicted": [
+            {
+              "guid": "2pfAHb2EL46hq_sMVbImE4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2wm6PO6TX9IxXwLP21HyQg",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOWH",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOZ3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOZQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObW",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObZ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOb_",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObb",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObg",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObq",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObv",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOci",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOdV",
+              "type": "IfcSpace"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "2pfAHb2EL46hq_sMVbImE4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2wm6PO6TX9IxXwLP21HyQg",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOWH",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOZQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObW",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObZ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOb_",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObb",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObg",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObq",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObv",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOci",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOdV",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "2pfAHb2EL46hq_sMVbImE4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2wm6PO6TX9IxXwLP21HyQg",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOWH",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOZQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObW",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObZ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOb_",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObb",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObg",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObq",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eObv",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOci",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOdV",
+              "type": "IfcSpace"
+            }
+          ],
+          "fp_guids": [
+            {
+              "guid": "3ch3OBgkrCEw4mDhJ2eOZ3",
+              "type": "IfcSpace"
+            }
+          ],
+          "fn_guids": [],
+          "tp": 13,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.9285714285714286,
+          "recall": 1.0,
+          "f1": 0.962962962962963,
+          "is_perfect_match": false,
+          "elapsed_seconds": 9.3,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "wbdg_office": {
+          "predicted": [
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3k",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCG",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC_",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCu",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmr",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgnU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgrb",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgs1",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgs2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsJ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsK",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt8",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtD",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtJ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqW4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqX2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqXB",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqXE",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqXH",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqXi",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqYC",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqYa",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqYd",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqYj",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqYp",
+              "type": "IfcSpace"
+            }
+          ],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3k",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCG",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC_",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCu",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmr",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgnU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgrb",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgs1",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgs2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsJ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsK",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt8",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtD",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtJ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqW4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqX2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqXB",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqXE",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqXH",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqXi",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqYC",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqYa",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqYd",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqYj",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "06njXbG3HC4RydTXssDqYp",
+              "type": "IfcSpace"
+            }
+          ],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 27,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 7.2,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        }
+      },
+      "aggregated": {
+        "tp": 22,
+        "fp": 52,
+        "fn": 0,
+        "precision": 0.2973,
+        "recall": 1.0,
+        "f1": 0.4583
+      }
+    },
+    "spaces_same_storey_same_bottom_elevation": {
+      "models": {
+        "4351": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 5.4,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "digital_hub": {
+          "predicted": [
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM0",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM1",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMP",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMR",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMT",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ0",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ1",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ5",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ6",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ7",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ8",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ9",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQA",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQB",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQC",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQD",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQE",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQF",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQT",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQm",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQn",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQo",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQr",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjJ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjK",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjO",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjP",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjR",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjT",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjW",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjX",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjY",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjZ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wja",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjb",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjc",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjd",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wje",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjf",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjg",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjh",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wji",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjj",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjk",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjo",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WlY",
+              "type": "IfcSpace"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM0",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM1",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMP",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMR",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMT",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ0",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ1",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ5",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ6",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ7",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ8",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ9",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQA",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQB",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQC",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQD",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQE",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQF",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQT",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQm",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQn",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQo",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQr",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjJ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjK",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjO",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjP",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjR",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjT",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjW",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjX",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjY",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjZ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wja",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjb",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjc",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjd",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wje",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjf",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjg",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjh",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wji",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjj",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjk",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjo",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WlY",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM0",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM1",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTM4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMP",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMR",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMT",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "1aFRCtje92oh3_jKdNxTMV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ0",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ1",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ5",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ6",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ7",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ8",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQ9",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQA",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQB",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQC",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQD",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQE",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQF",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQT",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQm",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQn",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQo",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DCde23Rb8uBrhrJgjcLQr",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjJ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjK",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjO",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjP",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjR",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjT",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjW",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjX",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjY",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WjZ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wja",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjb",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjc",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjd",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wje",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjf",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjg",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjh",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wji",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjj",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjk",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7Wjo",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3DbdJyICv8GP1HEYzu7WlY",
+              "type": "IfcSpace"
+            }
+          ],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 64,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 5.8,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "samuel_macalister_sample_house": {
+          "predicted": [],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 7.7,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "wbdg_office": {
+          "predicted": [
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3X",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3Y",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3d",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3e",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3j",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3k",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC9",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCA",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCF",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCG",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCL",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCM",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCR",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC_",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCu",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCz",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmZ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgma",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmf",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmg",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgml",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmm",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmr",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgms",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmx",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmy",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgn0",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgnT",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgnU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgrW",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgrb",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgrc",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgrh",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgs1",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgs2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgs7",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgs8",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsD",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsE",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsJ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsK",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsP",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsy",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt1",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt7",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt8",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtD",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtE",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtJ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgts",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtx",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgty",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2p9k3Vk8DEmPDRJ6691rGh",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3If4otxpvBjO9DSa$bK$$x",
+              "type": "IfcSpace"
+            }
+          ],
+          "expected": [
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3X",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3Y",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3d",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3e",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3j",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3k",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC9",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCA",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCF",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCG",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCL",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCM",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCR",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC_",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCu",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCz",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmZ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgma",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmf",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmg",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgml",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmm",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmr",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgms",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmx",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmy",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgn0",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgnT",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgnU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgrW",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgrb",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgrc",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgrh",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgs1",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgs2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgs7",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgs8",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsD",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsE",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsJ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsK",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsP",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsy",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt1",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt7",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt8",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtD",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtE",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtJ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgts",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtx",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgty",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2p9k3Vk8DEmPDRJ6691rGh",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3If4otxpvBjO9DSa$bK$$x",
+              "type": "IfcSpace"
+            }
+          ],
+          "tp_guids": [
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3X",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3Y",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3d",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3e",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3j",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilg3k",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC3",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC4",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC9",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCA",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCF",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCG",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCL",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCM",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCR",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCS",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgC_",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCu",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgCz",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmZ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgma",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmf",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmg",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgml",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmm",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmr",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgms",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmx",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgmy",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgn0",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgnT",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgnU",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgrW",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgrb",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgrc",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgrh",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgs1",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgs2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgs7",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgs8",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsD",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsE",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsJ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsK",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsP",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsQ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsV",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgsy",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt1",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt2",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt7",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgt8",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtD",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtE",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtJ",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgts",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgtx",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "04Sq57eS5FffNezn2ilgty",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "2p9k3Vk8DEmPDRJ6691rGh",
+              "type": "IfcSpace"
+            },
+            {
+              "guid": "3If4otxpvBjO9DSa$bK$$x",
+              "type": "IfcSpace"
+            }
+          ],
+          "fp_guids": [],
+          "fn_guids": [],
+          "tp": 60,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "is_perfect_match": true,
+          "elapsed_seconds": 5.3,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        }
+      },
+      "aggregated": {
+        "tp": 124,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "unallocated_areas": {
+      "models": {
+        "4351": {
+          "predicted": [
+            {
+              "guid": "1neW5R2EX8$hGUNVKNOafz",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "1neW5R2EX8$hGUNVKNOagh",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "1neW5R2EX8$hGUNVKNOajs",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "1neW5R2EX8$hGUNVKNOajs",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "1neW5R2EX8$hGUNVKNOakd",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "1neW5R2EX8$hGUNVKNOakd",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "1o6iSxmUv8P91r$iXVGWXs",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "1o6iSxmUv8P91r$iXVGWXs",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "1o6iSxmUv8P91r$iXVGWYv",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "2iLpbw1JTCxhSAA5dilMd9",
+              "type": "IfcWallStandardCase"
+            }
+          ],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [
+            {
+              "guid": "1neW5R2EX8$hGUNVKNOafz",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "1neW5R2EX8$hGUNVKNOagh",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "1neW5R2EX8$hGUNVKNOajs",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "1neW5R2EX8$hGUNVKNOakd",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "1o6iSxmUv8P91r$iXVGWXs",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "1o6iSxmUv8P91r$iXVGWYv",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "2iLpbw1JTCxhSAA5dilMd9",
+              "type": "IfcWallStandardCase"
+            }
+          ],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 7,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 6.6,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "digital_hub": {
+          "predicted": [],
+          "expected": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwG",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwH",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwJ",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwK",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzX0",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzX3",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXC",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXD",
+              "type": "IfcWall"
+            }
+          ],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwG",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwH",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwJ",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "0YVU7tDBX86u6UVVsSmdwK",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzX0",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzX3",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXC",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "3LF03GdXv2GhSTK1xTZzXD",
+              "type": "IfcWall"
+            }
+          ],
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 5.7,
+          "fn_context": [
+            {
+              "title": "Unallocated Area (4.97 M2)",
+              "description": "Unallocated Areas\nThe unallocated area is 4.97 m2.\n",
+              "missed_guids": [
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzX0",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzX3",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzXC",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzXD",
+                  "type": "IfcWall"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzX0",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzX3",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzXC",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "3LF03GdXv2GhSTK1xTZzXD",
+                  "type": "IfcWall"
+                }
+              ]
+            },
+            {
+              "title": "Unallocated Area (4.97 M2)",
+              "description": "Unallocated Areas\nThe unallocated area is 4.97 m2.\n",
+              "missed_guids": [
+                {
+                  "guid": "0YVU7tDBX86u6UVVsSmdwG",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "0YVU7tDBX86u6UVVsSmdwH",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "0YVU7tDBX86u6UVVsSmdwJ",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "0YVU7tDBX86u6UVVsSmdwK",
+                  "type": "IfcWall"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "0YVU7tDBX86u6UVVsSmdwG",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "0YVU7tDBX86u6UVVsSmdwH",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "0YVU7tDBX86u6UVVsSmdwJ",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "0YVU7tDBX86u6UVVsSmdwK",
+                  "type": "IfcWall"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "samuel_macalister_sample_house": {
+          "predicted": [],
+          "expected": [
+            {
+              "guid": "0NWseyvsH7_gBW225aGtuD",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "0NWseyvsH7_gBW225aGtwW",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "0lntrd6l1AGwfcnKJK5qmF",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "1jq3WIaE92UPTHNxmrWm6f",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "2OulbipBrAkwQNv_KJRUYY",
+              "type": "IfcCurtainWall"
+            },
+            {
+              "guid": "2OulbipBrAkwQNv_KJRUgr",
+              "type": "IfcCurtainWall"
+            },
+            {
+              "guid": "2hD3j_DmLBXxhCCy1gOWVy",
+              "type": "IfcCurtainWall"
+            },
+            {
+              "guid": "38NblWsDL1I8DljLvn67bV",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "38NblWsDL1I8DljLvn67bV",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "38NblWsDL1I8DljLvn67cE",
+              "type": "IfcCurtainWall"
+            },
+            {
+              "guid": "38NblWsDL1I8DljLvn67cw",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "38NblWsDL1I8DljLvn67cw",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "39NeMDaWPEh9g8$CxWwg0v",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "39NeMDaWPEh9g8$CxWwg0v",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "3lIj7B0LnBjf0mvxk2zuuc",
+              "type": "IfcColumn"
+            }
+          ],
+          "tp_guids": [],
+          "fp_guids": [],
+          "fn_guids": [
+            {
+              "guid": "0NWseyvsH7_gBW225aGtuD",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "0NWseyvsH7_gBW225aGtwW",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "0lntrd6l1AGwfcnKJK5qmF",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "1jq3WIaE92UPTHNxmrWm6f",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "2OulbipBrAkwQNv_KJRUYY",
+              "type": "IfcCurtainWall"
+            },
+            {
+              "guid": "2OulbipBrAkwQNv_KJRUgr",
+              "type": "IfcCurtainWall"
+            },
+            {
+              "guid": "2hD3j_DmLBXxhCCy1gOWVy",
+              "type": "IfcCurtainWall"
+            },
+            {
+              "guid": "38NblWsDL1I8DljLvn67bV",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "38NblWsDL1I8DljLvn67cE",
+              "type": "IfcCurtainWall"
+            },
+            {
+              "guid": "38NblWsDL1I8DljLvn67cw",
+              "type": "IfcWall"
+            },
+            {
+              "guid": "39NeMDaWPEh9g8$CxWwg0v",
+              "type": "IfcWallStandardCase"
+            },
+            {
+              "guid": "3lIj7B0LnBjf0mvxk2zuuc",
+              "type": "IfcColumn"
+            }
+          ],
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 9.0,
+          "fn_context": [
+            {
+              "title": "Unallocated Area (8.40 M2)",
+              "description": "Unallocated Areas\nThe unallocated area is 8.40 m2.\n",
+              "missed_guids": [
+                {
+                  "guid": "0NWseyvsH7_gBW225aGtuD",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "0NWseyvsH7_gBW225aGtwW",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "2OulbipBrAkwQNv_KJRUYY",
+                  "type": "IfcCurtainWall"
+                },
+                {
+                  "guid": "2OulbipBrAkwQNv_KJRUgr",
+                  "type": "IfcCurtainWall"
+                },
+                {
+                  "guid": "2hD3j_DmLBXxhCCy1gOWVy",
+                  "type": "IfcCurtainWall"
+                },
+                {
+                  "guid": "38NblWsDL1I8DljLvn67bV",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "38NblWsDL1I8DljLvn67cw",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "39NeMDaWPEh9g8$CxWwg0v",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "3lIj7B0LnBjf0mvxk2zuuc",
+                  "type": "IfcColumn"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "0NWseyvsH7_gBW225aGtuD",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "0NWseyvsH7_gBW225aGtwW",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "2OulbipBrAkwQNv_KJRUYY",
+                  "type": "IfcCurtainWall"
+                },
+                {
+                  "guid": "2OulbipBrAkwQNv_KJRUgr",
+                  "type": "IfcCurtainWall"
+                },
+                {
+                  "guid": "2hD3j_DmLBXxhCCy1gOWVy",
+                  "type": "IfcCurtainWall"
+                },
+                {
+                  "guid": "38NblWsDL1I8DljLvn67bV",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "38NblWsDL1I8DljLvn67cw",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "39NeMDaWPEh9g8$CxWwg0v",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "3lIj7B0LnBjf0mvxk2zuuc",
+                  "type": "IfcColumn"
+                }
+              ]
+            },
+            {
+              "title": "Unallocated Area (8.66 M2)",
+              "description": "Unallocated Areas\nThe unallocated area is 8.66 m2.\n",
+              "missed_guids": [
+                {
+                  "guid": "0lntrd6l1AGwfcnKJK5qmF",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "1jq3WIaE92UPTHNxmrWm6f",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "38NblWsDL1I8DljLvn67bV",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "38NblWsDL1I8DljLvn67cE",
+                  "type": "IfcCurtainWall"
+                },
+                {
+                  "guid": "38NblWsDL1I8DljLvn67cw",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "39NeMDaWPEh9g8$CxWwg0v",
+                  "type": "IfcWallStandardCase"
+                }
+              ],
+              "all_guids": [
+                {
+                  "guid": "0lntrd6l1AGwfcnKJK5qmF",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "1jq3WIaE92UPTHNxmrWm6f",
+                  "type": "IfcWallStandardCase"
+                },
+                {
+                  "guid": "38NblWsDL1I8DljLvn67bV",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "38NblWsDL1I8DljLvn67cE",
+                  "type": "IfcCurtainWall"
+                },
+                {
+                  "guid": "38NblWsDL1I8DljLvn67cw",
+                  "type": "IfcWall"
+                },
+                {
+                  "guid": "39NeMDaWPEh9g8$CxWwg0v",
+                  "type": "IfcWallStandardCase"
+                }
+              ]
+            }
+          ],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        },
+        "wbdg_office": {
+          "predicted": [
+            {
+              "guid": "1b0OOEH1P4cx$jYCmjq8Ya",
+              "type": "IfcWallStandardCase"
+            }
+          ],
+          "expected": [],
+          "tp_guids": [],
+          "fp_guids": [
+            {
+              "guid": "1b0OOEH1P4cx$jYCmjq8Ya",
+              "type": "IfcWallStandardCase"
+            }
+          ],
+          "fn_guids": [],
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "is_perfect_match": false,
+          "elapsed_seconds": 9.5,
+          "fn_context": [],
+          "log": "Code executed successfully (no output)\nCode executed successfully (no output)"
+        }
+      },
+      "aggregated": {
+        "tp": 0,
+        "fp": 8,
+        "fn": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  },
+  "global": {
+    "tp": 183,
+    "fp": 90,
+    "fn": 76,
+    "precision": 0.6703,
+    "recall": 0.7066,
+    "f1": 0.688
+  }
+}

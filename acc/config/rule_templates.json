@@ -1,0 +1,162 @@
+{
+  "304.3.1": {
+    "rule_code": "304.3.1",
+    "rule_title": "304_3_1_circular_space",
+    "description_pattern": "304.3.1 Circular Space",
+    "question": "What spaces in the current IFC model do not have enough room for wheelchair turning space with the required diameter?",
+    "rule": "304.3.1 Circular Space\nCircular space shall have a diameter of 1.52 m (60 inches) minimum.",
+    "solibri_description": "The turning space shall be a circular space with a 60–inch (1525 mm) minimum diameter. Please note: The turning space shall be permitted to include knee and toe clearance. This rule is not checking knee and toe clearance.\nSupport Tag: SOL/209/2.0",
+    "parameters": "Applicable Space Classifications: Balcony, Circulation, Garage, Habitable, Institutional, Lobby, Mercantile, Office, Parking, Production, Refuge, Stair Hall, Workplace",
+    "extraction_element": "IfcSpace"
+  },
+  "305.3": {
+    "rule_code": "305.3",
+    "rule_title": "305_3_size",
+    "description_pattern": "305.3 Size",
+    "question": "What spaces in the current IFC model have inaccessible areas?",
+    "rule": "305.3 Size\nThe clear floor or ground space shall be 30 inches (760 mm) minimum by 48 inches (1220 mm) minimum.",
+    "solibri_description": "The clear floor or ground space shall be 30 inches (760 mm) minimum by 48 inches (1220 mm) minimum.\nSupport Tag: SOL/209/2.0",
+    "parameters": "Applicable Space Classifications: Balcony, Circulation, Garage, Habitable, Institutional, Lobby, Mercantile, Office, Parking, Production, Refuge, Stair Hall, Workplace",
+    "extraction_element": "IfcSpace"
+  },
+  "404.2.5": {
+    "rule_code": "404.2.5",
+    "rule_title": "404_2_5_two_doors_in_series",
+    "description_pattern": "404.2.5 Two Doors in Series\nDistance between doors",
+    "question": "What pairs of doors in series in the current IFC model do not have the minimum required distance between them?",
+    "rule": "404.2.5 Two Doors in Series\nDistance between two hinged or pivoted doors in series shall be 48 inches (1220 mm) minimum plus the width of any door swinging into the space.",
+    "solibri_description": "Distance between two hinged or pivoted doors in series shall be 48 inches (1220 mm) minimum plus the width of any door swinging into the space.\nSupport Tag: SOL/208/4.3",
+    "parameters": "Space Classification: One space must be Circulation, the other can be any classification (*); Door Defaults: Frame thickness = 0.03 m, Panel thickness = 0.04 m, Threshold height = 0.01 m",
+    "extraction_element": "IfcDoor"
+  },
+  "504.2": {
+    "rule_code": "504.2",
+    "rule_title": "504_2_stair_slab_connection",
+    "description_pattern": "504.2 Treads and Risers\n*is not connected to slabs",
+    "question": "What stairs in the current IFC model are not properly connected to slabs?",
+    "rule": "504.2 Treads and Risers\nAll stairs shall be connected to slabs.",
+    "solibri_description": "All stairs shall be connected to slabs.\nSupport Tag: SOL/210/4.1",
+    "parameters": "Stair Classification: Stair*",
+    "extraction_element": "IfcStair"
+  },
+  "504.2_non_uniform": {
+    "rule_code": "504.2",
+    "rule_title": "504_2_non_uniform_risers_treads",
+    "description_pattern": "504.2 Treads and Risers\n*has steps at the end that are non-uniform.",
+    "question": "What stairs in the current IFC model have non-uniform riser heights or tread depths?",
+    "rule": "504.2 Treads and Risers\nAll steps on a flight of stairs shall have uniform riser heights and uniform tread depths.",
+    "solibri_description": "All steps on a flight of stairs shall have uniform riser heights and uniform tread depths.\nSupport Tag: SOL/210/4.1",
+    "parameters": "Stair Classification: Stair*",
+    "extraction_element": "IfcStair"
+  },
+  "504.2_riser_height": {
+    "rule_code": "504.2",
+    "rule_title": "504_2_riser_height",
+    "description_pattern": "504.2 Treads and Risers\n*riser height",
+    "question": "What stairs in the current IFC model have riser heights that do not meet the required minimum or maximum?",
+    "rule": "504.2 Treads and Risers\nRisers shall be 4 inches (100 mm) high minimum and 7 inches (180 mm) high maximum.",
+    "solibri_description": "Risers shall be 4 inches (100 mm) high minimum and 7 inches (180 mm) high maximum.\nSupport Tag: SOL/210/4.1",
+    "parameters": "Stair Classification: Stair*",
+    "extraction_element": "IfcStair"
+  },
+  "504.2_tread_length": {
+    "rule_code": "504.2",
+    "rule_title": "504_2_tread_length",
+    "description_pattern": "504.2 Treads and Risers\n*tread length",
+    "question": "What stairs in the current IFC model have tread lengths that do not meet the required minimum?",
+    "rule": "504.2 Treads and Risers\nTreads shall be 11 inches (280 mm) deep minimum.",
+    "solibri_description": "Treads shall be 11 inches (280 mm) deep minimum.\nSupport Tag: SOL/210/4.1",
+    "parameters": "Stair Classification: Stair*",
+    "extraction_element": "IfcStair"
+  },
+  "clearance_front_of_doors": {
+    "rule_code": "BIM Validation: Clearance in Front of Doors",
+    "rule_title": "clearance_front_of_doors",
+    "description_pattern": "Clearance in Front of Doors\n- Component",
+    "question": "What doors in the current IFC model do not have the required clearance in front of them because a component intersects the free area?",
+    "rule": "Clearance in Front of Doors\nThis rule checks there is enough clearance in front of doors.",
+    "solibri_description": "This rule checks there is enough clearance on both sides of doors.\nSupport Tag: SOL/226/3.1",
+    "parameters": "Width, Depth, Height Adjustment: 0.05 m; Check both sides: false; Exclude: Door is Hatch",
+    "extraction_element": "IfcDoor"
+  },
+  "doors_and_windows": {
+    "rule_code": "BIM Validation: Doors and Windows",
+    "rule_title": "doors_and_windows",
+    "description_pattern": "Doors and Windows\n",
+    "question": "What doors or windows in the current IFC model are not located in the same floor as the wall they are related to, or are orphan doors/windows without a relation to any wall?",
+    "rule": "Doors and Windows\nThis rule checks that doors and windows in the model are located in the same floor as the wall they are related to. The rule checks also that the model doesn't contain any orphan doors or windows (a door or a window, which doesn't have a relation to any wall).",
+    "solibri_description": "This rule checks that doors and windows in the model are located in the same floor as the wall they are related to. The rule checks also that the model doesn't contain any orphan doors or windows (a door or a window, which doesn't have a relation to any wall)\nSupport Tag: SOL/176/2.2.",
+    "parameters": "Check Orphan Doors and Windows: True",
+    "extraction_element": "IfcDoor, IfcWindow"
+  },
+  "large_spaces_more_than_one_door": {
+    "rule_code": "Advanced Space Check: Large Spaces Have to Have More than One Door",
+    "rule_title": "large_spaces_more_than_one_door",
+    "description_pattern": "Large Spaces Have to Have More than One Door\nCount",
+    "question": "What large spaces in the current IFC model do not have the required minimum number of doors?",
+    "rule": "Large Spaces Have to Have More than One Door\nLarge spaces must have at least 2 doors.",
+    "solibri_description": "This rule checks that large spaces have at least 2 doors.\nSupport Tag: SOL/231/1.7",
+    "parameters": "Include Space Group Type: Is Undefined; Include Space Area: ≥ 50.0; Exclude - Space Usage: One Of [Outdoor Space, Parking, Terrace]; Target Value: 2; Exclude door = Hatch",
+    "extraction_element": "IfcSpace"
+  },
+  "slab_thickness": {
+    "rule_code": "BIM Validation: Slab Thickness",
+    "rule_title": "slab_thickness",
+    "description_pattern": "Slab Thickness\nSlab component(s) have wrong value",
+    "question": "What slabs in the current IFC model have thickness that does not meet the required minimum or maximum?",
+    "rule": "Slab Thickness\nThis rule checks that slab thickness is not too small or too large. Minimum thickness 0.30 m, maximum 1.0 m.",
+    "solibri_description": "This rule checks that slab thickness is not too small or too large.\nSupport Tag: SOL/230/1.1",
+    "parameters": "Exclude Slab Building Elements - General: One Of [Fixed Furnishings, Suspended Ceilings]; Include Slab Thickness: ≥ 0.30 m; Include Slab Thickness: ≤ 1.0 m",
+    "extraction_element": "IfcSlab"
+  },
+  "slabs_guarded_against_falling": {
+    "rule_code": "Slabs must be Guarded against Falling",
+    "rule_title": "slabs_guarded_against_falling",
+    "description_pattern": "Slabs must be Guarded against Falling\n",
+    "question": "What slabs in the current IFC model are not guarded against falling (missing barriers or acceptable drop to landing)?",
+    "rule": "Slabs must be Guarded against Falling\nThis rule checks that it is not possible to fall from slabs. The rule checks that horizontal components are surrounded by vertical components, such as walls or railings. If no vertical component exists on the edge of a horizontal component, another horizontal component or stairs needs to continue and the drop to the other horizontal component must not be more than specified.",
+    "solibri_description": "This rule checks that it is not possible to fall from slabs. The rule checks that horizontal components are surrounded by vertical components, such as walls, or railings. If no vertical component exists on the edge of a horizontal component, another horizontal component or stairs needs to continue and the drop to the other horizontal component must not be more than specified.\nSupport Tag: SOL/236/1.2",
+    "parameters": "Include Slab Building Elements - General: One Of [Balconies, Floor Slabs]. Barrier Components: Include Wall, Railing, Object, Column, Stair. Min barrier total height 1 m; max horizontal or vertical gap between barriers 0.1 m; max horizontal or vertical gap from platform to barriers 0.1 m. Fall and Landing: Include Slab, Site, Stair, Ramp. Max distance to landing 0.1 m; max fall 0.5 m; min landing width 0.2 m. Barrier height and climbable: distance to top of barrier (longest reach) 1 m; height of climb (unclimbable above) 0.6 m; side width (min foothold) 0.15 m. Barrier height measured from top of climbable curb: False",
+    "extraction_element": "IfcSlab"
+  },
+  "space_validation_inside": {
+    "rule_code": "General Space Check: Space Validation",
+    "rule_title": "space_validation_inside",
+    "description_pattern": "Space Validation\n- Components*inside the space",
+    "question": "What spaces in the current IFC model have components incorrectly inside the space (space validation - inside check)?",
+    "rule": "Space Validation\nThis rule checks that space geometry and location are correct. It also checks intersections (inside only) with other components. This template focuses only on the 'inside' check: components that are inside the space.",
+    "solibri_description": "This rule checks that space geometry and location are correct. It checks intersections (inside only) with other components.\nSupport Tag: SOL/202/1.4",
+    "parameters": "Include: Wall, CurtainWall, Column, Slab, Roof. Tolerance 0.03 m. Check Bottom surface: True; Check Top surface: False",
+    "extraction_element": "IfcSpace"
+  },
+  "space_validation_intersect": {
+    "rule_code": "General Space Check: Space Validation",
+    "rule_title": "space_validation_intersect",
+    "description_pattern": "Space Validation\n- Space intersects",
+    "question": "What spaces in the current IFC model intersect with slabs, walls or other components (space validation - intersect check)?",
+    "rule": "Space Validation\nThis rule checks that space geometry and location are correct. It checks that space does not incorrectly intersect with slabs, walls or other components. This template focuses only on the 'intersect' check.",
+    "solibri_description": "This rule checks that space geometry and location are correct. It checks that boundaries are near walls, columns or other objects, and space is touching a slab surface above and below itself. It also checks space height and intersections with other components.\nSupport Tag: SOL/202/1.4",
+    "parameters": "Include: Wall, CurtainWall, Column, Slab, Roof. Tolerance 0.03 m. Check Bottom surface: True; Check Top surface: False; Exclude: If component is fully inside the space.",
+    "extraction_element": "IfcSpace"
+  },
+  "spaces_same_storey_same_bottom_elevation": {
+    "rule_code": "Spaces in Same Building Storey Must Have Same Bottom Elevation",
+    "rule_title": "spaces_same_storey_same_bottom_elevation",
+    "description_pattern": "Spaces in Same Building Storey Must Have Same Bottom Elevation",
+    "question": "What spaces in the same building storey in the current IFC model do not have the same bottom elevation?",
+    "rule": "Spaces in Same Building Storey Must Have Same Bottom Elevation\nThe rule checks that components in the model or in the same building storey with the same construction type have same dimensions.",
+    "solibri_description": "The rule checks that components in the model or in the same building storey with the same construction type have same dimensions.\nSupport Tag: SOL/171/1.4",
+    "parameters": "",
+    "extraction_element": "IfcSpace"
+  },
+  "unallocated_areas": {
+    "rule_code": "Unallocated Areas",
+    "rule_title": "unallocated_areas",
+    "description_pattern": "Unallocated Areas\nThe unallocated area",
+    "question": "Where in the current IFC model are there unallocated areas (floor area not assigned to any space) that exceed the maximum allowed?",
+    "rule": "Unallocated Areas\nThis rule checks that space geometry and location are correct.",
+    "solibri_description": "This rule checks that space geometry and location are correct. \nSupport Tag: SOL/202/1.4",
+    "parameters": "Maximum allowed Unallocated space: 0.50 m2; Return Surrounding Walls",
+    "extraction_element": "IfcWall, IfcWallStandardCase, IfcCurtainWall, IfcColumn"
+  }
+}

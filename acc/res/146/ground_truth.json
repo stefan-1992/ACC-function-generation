@@ -1,0 +1,1642 @@
+{
+  "metadata": {
+    "model_name": "146",
+    "version": "v2",
+    "total_topics": 16,
+    "rules_count": 16,
+    "pass_rules_count": 12
+  },
+  "rules": {
+    "305_3_size": {
+      "rule_code": "305.3",
+      "rule_title": "305_3_size",
+      "question": "What spaces in the current IFC model have inaccessible areas?",
+      "rule": "305.3 Size\nThe clear floor or ground space shall be 30 inches (760 mm) minimum by 48 inches (1220 mm) minimum.",
+      "parameters": "Applicable Space Classifications: Balcony, Circulation, Garage, Habitable, Institutional, Lobby, Mercantile, Office, Parking, Production, Refuge, Stair Hall, Workplace",
+      "issues_count": 2,
+      "issues": [
+        {
+          "topic_id": "fd1d3a21-6823-4f92-a869-9d09580567cc",
+          "title": "Room",
+          "description": "305.3 Size\n",
+          "all_guids": [
+            "0CpFrpVKTErOvvNJQ1xWtW",
+            "0CpFrpVKTErOvvNJQ1xX$8",
+            "0CpFrpVKTErOvvNJQ1xX7h",
+            "0CpFrpVKTErOvvNJQ1xXLE",
+            "0CpFrpVKTErOvvNJQ1xXbB",
+            "0CpFrpVKTErOvvNJQ1xcAN",
+            "0CpFrpVKTErOvvNJQ1xciq",
+            "0CpFrpVKTErOvvNJQ1xcxr",
+            "0dKN4mXNDAnAFrDMHX6hYE",
+            "0dKN4mXNDAnAFrDMHX6hY_",
+            "0dKN4mXNDAnAFrDMHX6hYg",
+            "0dKN4mXNDAnAFrDMHX6hYr",
+            "2HHWvRxiD0NO14TN9miPxS",
+            "2HHWvRxiD0NO14TN9miPxd",
+            "2HHWvRxiD0NO14TN9miPxf",
+            "2HHWvRxiD0NO14TN9miPxg",
+            "2HHWvRxiD0NO14TN9miQ4a",
+            "2HHWvRxiD0NO14TN9miQ4l",
+            "2HHWvRxiD0NO14TN9miQ4o",
+            "2HHWvRxiD0NO14TN9miQ4q",
+            "2Lqo0Hhe57th$mRbbdlXhW",
+            "2Lqo0Hhe57th$mRbbdlXhY",
+            "2Lqo0Hhe57th$mRbbdlXhZ",
+            "2Lqo0Hhe57th$mRbbdlXha",
+            "2Lqo0Hhe57th$mRbbdlXhb",
+            "2Lqo0Hhe57th$mRbbdlXhd",
+            "2Lqo0Hhe57th$mRbbdlXj$",
+            "2Lqo0Hhe57th$mRbbdlXjW",
+            "2Lqo0Hhe57th$mRbbdlXjX",
+            "2Lqo0Hhe57th$mRbbdlXj_",
+            "2Lqo0Hhe57th$mRbbdlXjy",
+            "2Lqo0Hhe57th$mRbbdlXjz",
+            "3AUzwv4Jf2cxVtECK5ADt$",
+            "3AUzwv4Jf2cxVtECK5ADt_",
+            "3AUzwv4Jf2cxVtECK5ADtq",
+            "3AUzwv4Jf2cxVtECK5ADtr",
+            "3AUzwv4Jf2cxVtECK5ADtu",
+            "3AUzwv4Jf2cxVtECK5ADtv",
+            "3AUzwv4Jf2cxVtECK5ADtw",
+            "3AUzwv4Jf2cxVtECK5ADtx",
+            "3AUzwv4Jf2cxVtECK5ADv$",
+            "3AUzwv4Jf2cxVtECK5ADv_",
+            "3AUzwv4Jf2cxVtECK5ADve",
+            "3AUzwv4Jf2cxVtECK5ADvf",
+            "3AUzwv4Jf2cxVtECK5ADvg",
+            "3AUzwv4Jf2cxVtECK5ADvh",
+            "3AUzwv4Jf2cxVtECK5ADvi",
+            "3AUzwv4Jf2cxVtECK5ADvj",
+            "3AUzwv4Jf2cxVtECK5ADvk",
+            "3AUzwv4Jf2cxVtECK5ADvl",
+            "3AUzwv4Jf2cxVtECK5ADvq",
+            "3AUzwv4Jf2cxVtECK5ADvr",
+            "3AUzwv4Jf2cxVtECK5ADvu",
+            "3AUzwv4Jf2cxVtECK5ADvv",
+            "3AUzwv4Jf2cxVtECK5ADvw",
+            "3AUzwv4Jf2cxVtECK5ADvx",
+            "3HU9chNKD4ZQZehthRXev0",
+            "3HU9chNKD4ZQZehthRXev1",
+            "3HU9chNKD4ZQZehthRXev2",
+            "3HU9chNKD4ZQZehthRXev3",
+            "3HU9chNKD4ZQZehthRXevC",
+            "3HU9chNKD4ZQZehthRXevD",
+            "3HU9chNKD4ZQZehthRXevE",
+            "3HU9chNKD4ZQZehthRXevF",
+            "3HU9chNKD4ZQZehthRXevI",
+            "3HU9chNKD4ZQZehthRXevO",
+            "3HU9chNKD4ZQZehthRXevP",
+            "3HU9chNKD4ZQZehthRXevU",
+            "3HU9chNKD4ZQZehthRXevV",
+            "3HU9chNKD4ZQZehthRXevW",
+            "3HU9chNKD4ZQZehthRXevX",
+            "3HU9chNKD4ZQZehthRXevY",
+            "3HU9chNKD4ZQZehthRXevZ",
+            "3HU9chNKD4ZQZehthRXeva",
+            "3HU9chNKD4ZQZehthRXevb",
+            "3HU9chNKD4ZQZehthRXevc",
+            "3HU9chNKD4ZQZehthRXevd",
+            "3HU9chNKD4ZQZehthRXevo",
+            "3HU9chNKD4ZQZehthRXevp",
+            "3HU9chNKD4ZQZehthRXevs",
+            "3HU9chNKD4ZQZehthRXevy",
+            "3HU9chNKD4ZQZehthRXevz",
+            "3_3e8hPlTBFQmkqfJTZ0nX",
+            "3_3e8hPlTBFQmkqfJTZ0nm",
+            "3_3e8hPlTBFQmkqfJTZ0nn",
+            "3_3e8hPlTBFQmkqfJTZ0no",
+            "3_3e8hPlTBFQmkqfJTZ0np",
+            "3_3e8hPlTBFQmkqfJTZ0nr",
+            "3_3e8hPlTBFQmkqfJTZ0nu",
+            "3_3e8hPlTBFQmkqfJTZ0nw",
+            "3_3e8hPlTBFQmkqfJTZ0nx",
+            "3_3e8hPlTBFQmkqfJTZ0nz",
+            "3_3e8hPlTBFQmkqfJTZ0o0",
+            "3_3e8hPlTBFQmkqfJTZ0o2",
+            "3_3e8hPlTBFQmkqfJTZ0o3",
+            "3_3e8hPlTBFQmkqfJTZ0o5",
+            "3_3e8hPlTBFQmkqfJTZ0o9",
+            "3_3e8hPlTBFQmkqfJTZ0oC",
+            "3_3e8hPlTBFQmkqfJTZ0oE",
+            "3_3e8hPlTBFQmkqfJTZ0oF",
+            "3_3e8hPlTBFQmkqfJTZ0oK",
+            "3_3e8hPlTBFQmkqfJTZ0oM",
+            "3_3e8hPlTBFQmkqfJTZ0oN",
+            "3_3e8hPlTBFQmkqfJTZ0oO",
+            "3_3e8hPlTBFQmkqfJTZ0oP",
+            "3_3e8hPlTBFQmkqfJTZ0oQ",
+            "3_3e8hPlTBFQmkqfJTZ0oR",
+            "3_3e8hPlTBFQmkqfJTZ0oT"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "0CpFrpVKTErOvvNJQ1xWtW",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "0CpFrpVKTErOvvNJQ1xX$8",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "0CpFrpVKTErOvvNJQ1xX7h",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "0CpFrpVKTErOvvNJQ1xXLE",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "0CpFrpVKTErOvvNJQ1xXbB",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "0CpFrpVKTErOvvNJQ1xcAN",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "0CpFrpVKTErOvvNJQ1xciq",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "0CpFrpVKTErOvvNJQ1xcxr",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "0dKN4mXNDAnAFrDMHX6hYE",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "0dKN4mXNDAnAFrDMHX6hY_",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "0dKN4mXNDAnAFrDMHX6hYg",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "0dKN4mXNDAnAFrDMHX6hYr",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "2HHWvRxiD0NO14TN9miPxS",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "2HHWvRxiD0NO14TN9miPxd",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "2HHWvRxiD0NO14TN9miPxf",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "2HHWvRxiD0NO14TN9miPxg",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "2HHWvRxiD0NO14TN9miQ4a",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "2HHWvRxiD0NO14TN9miQ4l",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "2HHWvRxiD0NO14TN9miQ4o",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "2HHWvRxiD0NO14TN9miQ4q",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "2Lqo0Hhe57th$mRbbdlXhW",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "2Lqo0Hhe57th$mRbbdlXhY",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "2Lqo0Hhe57th$mRbbdlXhZ",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "2Lqo0Hhe57th$mRbbdlXha",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "2Lqo0Hhe57th$mRbbdlXhb",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "2Lqo0Hhe57th$mRbbdlXhd",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "2Lqo0Hhe57th$mRbbdlXj$",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "2Lqo0Hhe57th$mRbbdlXjW",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "2Lqo0Hhe57th$mRbbdlXjX",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "2Lqo0Hhe57th$mRbbdlXj_",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "2Lqo0Hhe57th$mRbbdlXjy",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "2Lqo0Hhe57th$mRbbdlXjz",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADt$",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADt_",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADtq",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADtr",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADtu",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADtv",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADtw",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADtx",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADv$",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADv_",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADve",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADvf",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADvg",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADvh",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADvi",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADvj",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADvk",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADvl",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADvq",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADvr",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADvu",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADvv",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADvw",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADvx",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXev0",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXev1",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXev2",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXev3",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevC",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevD",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevE",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevF",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevI",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevO",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevP",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevU",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevV",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevW",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevX",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevY",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevZ",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXeva",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevb",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevc",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevd",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevo",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevp",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevs",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevy",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevz",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0nX",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0nm",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0nn",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0no",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0np",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0nr",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0nu",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0nw",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0nx",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0nz",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0o0",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0o2",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0o3",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0o5",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0o9",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0oC",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0oE",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0oF",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0oK",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0oM",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0oN",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0oO",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0oP",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0oQ",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0oR",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0oT",
+              "ifc_type": "IfcFurniture"
+            }
+          ],
+          "required_guids": [
+            "0dKN4mXNDAnAFrDMHX6hYE",
+            "0dKN4mXNDAnAFrDMHX6hY_",
+            "0dKN4mXNDAnAFrDMHX6hYg",
+            "0dKN4mXNDAnAFrDMHX6hYr",
+            "2HHWvRxiD0NO14TN9miPxS",
+            "2HHWvRxiD0NO14TN9miPxd",
+            "2HHWvRxiD0NO14TN9miPxf",
+            "2HHWvRxiD0NO14TN9miPxg",
+            "2HHWvRxiD0NO14TN9miQ4a",
+            "2HHWvRxiD0NO14TN9miQ4l",
+            "2HHWvRxiD0NO14TN9miQ4o",
+            "2HHWvRxiD0NO14TN9miQ4q"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        },
+        {
+          "topic_id": "884aefa9-7605-4f36-bbcf-b3ce3d5d960f",
+          "title": "Space.0.8 : Reception[reception]",
+          "description": "305.3 Size\nSpace.0.8 : Reception[Reception] has inaccessible areas.\n",
+          "all_guids": [
+            "2e6obW4U18k8fWnjcAEwga",
+            "3Sv2T6yPDDMe7abn3BlS7c",
+            "3Sv2T6yPDDMe7abn3BlS8z",
+            "3Sv2T6yPDDMe7abn3BlSN9",
+            "3Sv2T6yPDDMe7abn3BlSRr",
+            "3Sv2T6yPDDMe7abn3BlSWo",
+            "3Sv2T6yPDDMe7abn3BlT8a",
+            "3Sv2T6yPDDMe7abn3BlTAt",
+            "3Sv2T6yPDDMe7abn3BlTCI",
+            "3Sv2T6yPDDMe7abn3BlTNG",
+            "3Sv2T6yPDDMe7abn3BlTP1",
+            "3Sv2T6yPDDMe7abn3BlTPH",
+            "3Sv2T6yPDDMe7abn3BlTc0",
+            "3Sv2T6yPDDMe7abn3BlTiJ",
+            "3Sv2T6yPDDMe7abn3BlTyA"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "2e6obW4U18k8fWnjcAEwga",
+              "ifc_type": "IfcSpace"
+            },
+            {
+              "guid": "3Sv2T6yPDDMe7abn3BlS7c",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3Sv2T6yPDDMe7abn3BlS8z",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3Sv2T6yPDDMe7abn3BlSN9",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3Sv2T6yPDDMe7abn3BlSRr",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3Sv2T6yPDDMe7abn3BlSWo",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3Sv2T6yPDDMe7abn3BlT8a",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3Sv2T6yPDDMe7abn3BlTAt",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3Sv2T6yPDDMe7abn3BlTCI",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3Sv2T6yPDDMe7abn3BlTNG",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3Sv2T6yPDDMe7abn3BlTP1",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3Sv2T6yPDDMe7abn3BlTPH",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3Sv2T6yPDDMe7abn3BlTc0",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3Sv2T6yPDDMe7abn3BlTiJ",
+              "ifc_type": "IfcFurniture"
+            },
+            {
+              "guid": "3Sv2T6yPDDMe7abn3BlTyA",
+              "ifc_type": "IfcFurniture"
+            }
+          ],
+          "required_guids": [
+            "2e6obW4U18k8fWnjcAEwga"
+          ],
+          "extraction_element": [
+            "IfcSpace"
+          ]
+        }
+      ]
+    },
+    "504_2_riser_height": {
+      "rule_code": "504.2",
+      "rule_title": "504_2_riser_height",
+      "question": "What stairs in the current IFC model have riser heights that do not meet the required minimum or maximum?",
+      "rule": "504.2 Treads and Risers\nRisers shall be 4 inches (100 mm) high minimum and 7 inches (180 mm) high maximum.",
+      "parameters": "Stair Classification: Stair*",
+      "issues_count": 1,
+      "issues": [
+        {
+          "topic_id": "cd729640-7dd3-4ddf-b56a-a67b2a8941b2",
+          "title": "Stair.2.1: 0.17 M",
+          "description": "504.2 Treads and Risers\nStair Stair.2.1 has steps at the beginning that are non-uniform. Riser height at beginning is 0.17 m and elsewhere 0.17 m.\n",
+          "all_guids": [
+            "1h3hC3BBjB$Af_CPYDzLhe",
+            "3_3e8hPlTBFQmkqfJTZ0n3"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "1h3hC3BBjB$Af_CPYDzLhe",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0n3",
+              "ifc_type": "IfcStair"
+            }
+          ],
+          "required_guids": [
+            "3_3e8hPlTBFQmkqfJTZ0n3"
+          ],
+          "extraction_element": [
+            "IfcStair"
+          ]
+        }
+      ]
+    },
+    "clearance_front_of_doors": {
+      "rule_code": "BIM Validation: Clearance in Front of Doors",
+      "rule_title": "clearance_front_of_doors",
+      "question": "What doors in the current IFC model do not have the required clearance in front of them because a component intersects the free area?",
+      "rule": "Clearance in Front of Doors\nThis rule checks there is enough clearance in front of doors.",
+      "parameters": "Width, Depth, Height Adjustment: 0.05 m; Check both sides: false; Exclude: Door is Hatch",
+      "issues_count": 10,
+      "issues": [
+        {
+          "topic_id": "f719c1b8-1f95-4156-b906-f5de0f0779d1",
+          "title": "Flow Terminal.0.1, Flow Terminal.0.2 Too Close To Door.0.2 Component",
+          "description": "Clearance in Front of Doors\n- Component Flow Terminal.0.1 intersects the required free area with dimensions 0.26 m and 0.17 m.<br/>\n- Flow Terminal.0.2 intersects the required free area in 2 locations: with dimensions  0.26 m and 0.17 m\n  0.22 m and 0.15 m\n",
+          "all_guids": [
+            "2BBCNtipfAzRdC1d8kaceQ",
+            "2BBCNtipfAzRdC1d8kachd",
+            "2BBCNtipfAzRdC1d8kadJX"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "2BBCNtipfAzRdC1d8kaceQ",
+              "ifc_type": "IfcFlowTerminal"
+            },
+            {
+              "guid": "2BBCNtipfAzRdC1d8kachd",
+              "ifc_type": "IfcDoor"
+            },
+            {
+              "guid": "2BBCNtipfAzRdC1d8kadJX",
+              "ifc_type": "IfcFlowTerminal"
+            }
+          ],
+          "required_guids": [
+            "2BBCNtipfAzRdC1d8kachd"
+          ],
+          "extraction_element": [
+            "IfcDoor"
+          ]
+        },
+        {
+          "topic_id": "3bbb55b2-c34c-4f3f-86f5-69ce353347ef",
+          "title": "Flow Terminal.0.11, Flow Terminal.0.10 Too Close To Door.0.10 Component",
+          "description": "Clearance in Front of Doors\n- Component Flow Terminal.0.11 intersects the required free area with dimensions 0.13 m and 0.03 m.<br/>\n- Flow Terminal.0.10 intersects the required free area in 2 locations: with dimensions  0.13 m and 0.03 m\n  0.35 m and 0.29 m\n",
+          "all_guids": [
+            "3AUzwv4Jf2cxVtECK5ADvs",
+            "3HU9chNKD4ZQZehthRXfom",
+            "3HU9chNKD4ZQZehthRXfoo"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADvs",
+              "ifc_type": "IfcDoor"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXfom",
+              "ifc_type": "IfcFlowTerminal"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXfoo",
+              "ifc_type": "IfcFlowTerminal"
+            }
+          ],
+          "required_guids": [
+            "3AUzwv4Jf2cxVtECK5ADvs"
+          ],
+          "extraction_element": [
+            "IfcDoor"
+          ]
+        },
+        {
+          "topic_id": "7ef123d3-990b-458e-a0e7-9c6285105aef",
+          "title": "Flow Terminal.0.12, Flow Terminal.0.14 Too Close To Door.0.1 Component",
+          "description": "Clearance in Front of Doors\n- Component Flow Terminal.0.12 intersects the required free area with dimensions 0.13 m and 0.02 m.<br/>\n- Flow Terminal.0.14 intersects the required free area in 2 locations: with dimensions  0.13 m and 0.02 m\n  0.34 m and 0.28 m\n",
+          "all_guids": [
+            "0CpFrpVKTErOvvNJQ1xWhr",
+            "3HU9chNKD4ZQZehthRXfJ9",
+            "3HU9chNKD4ZQZehthRXfjI"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "0CpFrpVKTErOvvNJQ1xWhr",
+              "ifc_type": "IfcDoor"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXfJ9",
+              "ifc_type": "IfcFlowTerminal"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXfjI",
+              "ifc_type": "IfcFlowTerminal"
+            }
+          ],
+          "required_guids": [
+            "0CpFrpVKTErOvvNJQ1xWhr"
+          ],
+          "extraction_element": [
+            "IfcDoor"
+          ]
+        },
+        {
+          "topic_id": "c619db4e-829d-4232-a97d-59f4732876aa",
+          "title": "Flow Terminal.0.16, Flow Terminal.0.15 Too Close To Door.0.17 Component",
+          "description": "Clearance in Front of Doors\n- Component Flow Terminal.0.16 intersects the required free area with dimensions 0.26 m and 0.17 m.<br/>\n- Flow Terminal.0.15 intersects the required free area in 2 locations: with dimensions  0.26 m and 0.17 m\n  0.22 m and 0.15 m\n",
+          "all_guids": [
+            "294IZm1s9CWxkDIbbHNRJ4",
+            "294IZm1s9CWxkDIbbHNRJ5",
+            "294IZm1s9CWxkDIbbHNRJ6"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "294IZm1s9CWxkDIbbHNRJ4",
+              "ifc_type": "IfcFlowTerminal"
+            },
+            {
+              "guid": "294IZm1s9CWxkDIbbHNRJ5",
+              "ifc_type": "IfcFlowTerminal"
+            },
+            {
+              "guid": "294IZm1s9CWxkDIbbHNRJ6",
+              "ifc_type": "IfcDoor"
+            }
+          ],
+          "required_guids": [
+            "294IZm1s9CWxkDIbbHNRJ6"
+          ],
+          "extraction_element": [
+            "IfcDoor"
+          ]
+        },
+        {
+          "topic_id": "f27dc153-8eb5-4a7d-ab60-3b99ad402075",
+          "title": "Flow Terminal.0.7, Flow Terminal.0.13 Too Close To Door.0.5 Component",
+          "description": "Clearance in Front of Doors\n- Component Flow Terminal.0.7 intersects the required free area with dimensions 0.13 m and 0.03 m.<br/>\n- Flow Terminal.0.13 intersects the required free area in 2 locations: with dimensions  0.13 m and 0.03 m\n  0.35 m and 0.29 m\n",
+          "all_guids": [
+            "3AUzwv4Jf2cxVtECK5ADts",
+            "3HU9chNKD4ZQZehthRXfOe",
+            "3HU9chNKD4ZQZehthRXfqt"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADts",
+              "ifc_type": "IfcDoor"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXfOe",
+              "ifc_type": "IfcFlowTerminal"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXfqt",
+              "ifc_type": "IfcFlowTerminal"
+            }
+          ],
+          "required_guids": [
+            "3AUzwv4Jf2cxVtECK5ADts"
+          ],
+          "extraction_element": [
+            "IfcDoor"
+          ]
+        },
+        {
+          "topic_id": "b9e28fb2-5776-498d-990d-b896f8d32e49",
+          "title": "Flow Terminal.0.9, Flow Terminal.0.8 Too Close To Door.0.9 Component",
+          "description": "Clearance in Front of Doors\n- Component Flow Terminal.0.9 intersects the required free area with dimensions 0.13 m and 0.02 m.<br/>\n- Flow Terminal.0.8 intersects the required free area in 2 locations: with dimensions  0.13 m and 0.02 m\n  0.34 m and 0.28 m\n",
+          "all_guids": [
+            "3AUzwv4Jf2cxVtECK5ADva",
+            "3HU9chNKD4ZQZehthRXfon",
+            "3HU9chNKD4ZQZehthRXfop"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3AUzwv4Jf2cxVtECK5ADva",
+              "ifc_type": "IfcDoor"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXfon",
+              "ifc_type": "IfcFlowTerminal"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXfop",
+              "ifc_type": "IfcFlowTerminal"
+            }
+          ],
+          "required_guids": [
+            "3AUzwv4Jf2cxVtECK5ADva"
+          ],
+          "extraction_element": [
+            "IfcDoor"
+          ]
+        },
+        {
+          "topic_id": "fdf62ac2-d3cd-41fb-9368-23c610148b06",
+          "title": "Flow Terminal.1.3, Flow Terminal.1.1 Too Close To Door.1.11 Component",
+          "description": "Clearance in Front of Doors\n- Component Flow Terminal.1.3 intersects the required free area with dimensions 0.13 m and 0.03 m.<br/>\n- Flow Terminal.1.1 intersects the required free area in 2 locations: with dimensions  0.13 m and 0.03 m\n  0.35 m and 0.29 m\n",
+          "all_guids": [
+            "3HU9chNKD4ZQZehthRXev_",
+            "3HU9chNKD4ZQZehthRXfm2",
+            "3HU9chNKD4ZQZehthRXfmC"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3HU9chNKD4ZQZehthRXev_",
+              "ifc_type": "IfcDoor"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXfm2",
+              "ifc_type": "IfcFlowTerminal"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXfmC",
+              "ifc_type": "IfcFlowTerminal"
+            }
+          ],
+          "required_guids": [
+            "3HU9chNKD4ZQZehthRXev_"
+          ],
+          "extraction_element": [
+            "IfcDoor"
+          ]
+        },
+        {
+          "topic_id": "b35cd11b-080e-4ff1-838c-6a6da1240e75",
+          "title": "Flow Terminal.1.4, Flow Terminal.1.2 Too Close To Door.1.8 Component",
+          "description": "Clearance in Front of Doors\n- Component Flow Terminal.1.4 intersects the required free area with dimensions 0.13 m and 0.02 m.<br/>\n- Flow Terminal.1.2 intersects the required free area in 2 locations: with dimensions  0.13 m and 0.02 m\n  0.34 m and 0.28 m\n",
+          "all_guids": [
+            "3HU9chNKD4ZQZehthRXevi",
+            "3HU9chNKD4ZQZehthRXfm3",
+            "3HU9chNKD4ZQZehthRXfmD"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevi",
+              "ifc_type": "IfcDoor"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXfm3",
+              "ifc_type": "IfcFlowTerminal"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXfmD",
+              "ifc_type": "IfcFlowTerminal"
+            }
+          ],
+          "required_guids": [
+            "3HU9chNKD4ZQZehthRXevi"
+          ],
+          "extraction_element": [
+            "IfcDoor"
+          ]
+        },
+        {
+          "topic_id": "60bd4881-b662-4a8a-95e3-c4cfc8ed9d48",
+          "title": "Flow Terminal.1.7, Flow Terminal.1.5 Too Close To Door.1.13 Component",
+          "description": "Clearance in Front of Doors\n- Component Flow Terminal.1.7 intersects the required free area with dimensions 0.13 m and 0.03 m.<br/>\n- Flow Terminal.1.5 intersects the required free area in 2 locations: with dimensions  0.13 m and 0.03 m\n  0.35 m and 0.29 m\n",
+          "all_guids": [
+            "3HU9chNKD4ZQZehthRXevQ",
+            "3HU9chNKD4ZQZehthRXfm0",
+            "3HU9chNKD4ZQZehthRXfm6"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3HU9chNKD4ZQZehthRXevQ",
+              "ifc_type": "IfcDoor"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXfm0",
+              "ifc_type": "IfcFlowTerminal"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXfm6",
+              "ifc_type": "IfcFlowTerminal"
+            }
+          ],
+          "required_guids": [
+            "3HU9chNKD4ZQZehthRXevQ"
+          ],
+          "extraction_element": [
+            "IfcDoor"
+          ]
+        },
+        {
+          "topic_id": "0b92f88e-f705-4ef4-bd40-98e14a8059d1",
+          "title": "Flow Terminal.1.8, Flow Terminal.1.6 Too Close To Door.1.10 Component",
+          "description": "Clearance in Front of Doors\n- Component Flow Terminal.1.8 intersects the required free area with dimensions 0.13 m and 0.02 m.<br/>\n- Flow Terminal.1.6 intersects the required free area in 2 locations: with dimensions  0.13 m and 0.02 m\n  0.34 m and 0.28 m\n",
+          "all_guids": [
+            "3HU9chNKD4ZQZehthRXev8",
+            "3HU9chNKD4ZQZehthRXfm1",
+            "3HU9chNKD4ZQZehthRXfm7"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "3HU9chNKD4ZQZehthRXev8",
+              "ifc_type": "IfcDoor"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXfm1",
+              "ifc_type": "IfcFlowTerminal"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXfm7",
+              "ifc_type": "IfcFlowTerminal"
+            }
+          ],
+          "required_guids": [
+            "3HU9chNKD4ZQZehthRXev8"
+          ],
+          "extraction_element": [
+            "IfcDoor"
+          ]
+        }
+      ]
+    },
+    "slabs_guarded_against_falling": {
+      "rule_code": "Slabs must be Guarded against Falling",
+      "rule_title": "slabs_guarded_against_falling",
+      "question": "What slabs in the current IFC model are not guarded against falling (missing barriers or acceptable drop to landing)?",
+      "rule": "Slabs must be Guarded against Falling\nThis rule checks that it is not possible to fall from slabs. The rule checks that horizontal components are surrounded by vertical components, such as walls or railings. If no vertical component exists on the edge of a horizontal component, another horizontal component or stairs needs to continue and the drop to the other horizontal component must not be more than specified.",
+      "parameters": "Include Slab Building Elements - General: One Of [Balconies, Floor Slabs]. Barrier Components: Include Wall, Railing, Object, Column, Stair. Min barrier total height 1 m; max horizontal or vertical gap between barriers 0.1 m; max horizontal or vertical gap from platform to barriers 0.1 m. Fall and Landing: Include Slab, Site, Stair, Ramp. Max distance to landing 0.1 m; max fall 0.5 m; min landing width 0.2 m. Barrier height and climbable: distance to top of barrier (longest reach) 1 m; height of climb (unclimbable above) 0.6 m; side width (min foothold) 0.15 m. Barrier height measured from top of climbable curb: False",
+      "issues_count": 3,
+      "issues": [
+        {
+          "topic_id": "a03ac0e1-5fec-4904-b31d-328789b8ae18",
+          "title": "Missing Barriers",
+          "description": "Slabs must be Guarded against Falling\n",
+          "all_guids": [
+            "1h3hC3BBjB$Af_CPYDzLeu",
+            "1h3hC3BBjB$Af_CPYDzLhe",
+            "1h3hC3BBjB$Af_CPYDzLjb",
+            "1r8CYT0Xz2dhgZ7ykPyHqu",
+            "1r8CYT0Xz2dhgZ7ykPyU0V",
+            "1r8CYT0Xz2dhgZ7ykPyU0d",
+            "1r8CYT0Xz2dhgZ7ykPyU0l",
+            "1r8CYT0Xz2dhgZ7ykPyU7g",
+            "1r8CYT0Xz2dhgZ7ykPyU7i",
+            "1r8CYT0Xz2dhgZ7ykPyU7j",
+            "1r8CYT0Xz2dhgZ7ykPyU7l",
+            "1r8CYT0Xz2dhgZ7ykPyU7m",
+            "1r8CYT0Xz2dhgZ7ykPyU7n",
+            "1r8CYT0Xz2dhgZ7ykPyU7o",
+            "1r8CYT0Xz2dhgZ7ykPyU7p",
+            "1r8CYT0Xz2dhgZ7ykPyU7v",
+            "1r8CYT0Xz2dhgZ7ykPyU84",
+            "1r8CYT0Xz2dhgZ7ykPyU86",
+            "1r8CYT0Xz2dhgZ7ykPyU87",
+            "1r8CYT0Xz2dhgZ7ykPyU8P",
+            "1r8CYT0Xz2dhgZ7ykPyU8c",
+            "1r8CYT0Xz2dhgZ7ykPyU8i",
+            "1r8CYT0Xz2dhgZ7ykPyU8j",
+            "1r8CYT0Xz2dhgZ7ykPyU8o",
+            "1r8CYT0Xz2dhgZ7ykPyU8r"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "1h3hC3BBjB$Af_CPYDzLeu",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1h3hC3BBjB$Af_CPYDzLhe",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1h3hC3BBjB$Af_CPYDzLjb",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyHqu",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU0V",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU0d",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU0l",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU7g",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU7i",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU7j",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU7l",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU7m",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU7n",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU7o",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU7p",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU7v",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU84",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU86",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU87",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU8P",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU8c",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU8i",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU8j",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU8o",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1r8CYT0Xz2dhgZ7ykPyU8r",
+              "ifc_type": "IfcSlab"
+            }
+          ],
+          "required_guids": [
+            "1h3hC3BBjB$Af_CPYDzLeu",
+            "1h3hC3BBjB$Af_CPYDzLhe",
+            "1h3hC3BBjB$Af_CPYDzLjb",
+            "1r8CYT0Xz2dhgZ7ykPyHqu",
+            "1r8CYT0Xz2dhgZ7ykPyU0V",
+            "1r8CYT0Xz2dhgZ7ykPyU0d",
+            "1r8CYT0Xz2dhgZ7ykPyU0l",
+            "1r8CYT0Xz2dhgZ7ykPyU7g",
+            "1r8CYT0Xz2dhgZ7ykPyU7i",
+            "1r8CYT0Xz2dhgZ7ykPyU7j",
+            "1r8CYT0Xz2dhgZ7ykPyU7l",
+            "1r8CYT0Xz2dhgZ7ykPyU7m",
+            "1r8CYT0Xz2dhgZ7ykPyU7n",
+            "1r8CYT0Xz2dhgZ7ykPyU7o",
+            "1r8CYT0Xz2dhgZ7ykPyU7p",
+            "1r8CYT0Xz2dhgZ7ykPyU7v",
+            "1r8CYT0Xz2dhgZ7ykPyU84",
+            "1r8CYT0Xz2dhgZ7ykPyU86",
+            "1r8CYT0Xz2dhgZ7ykPyU87",
+            "1r8CYT0Xz2dhgZ7ykPyU8P",
+            "1r8CYT0Xz2dhgZ7ykPyU8c",
+            "1r8CYT0Xz2dhgZ7ykPyU8i",
+            "1r8CYT0Xz2dhgZ7ykPyU8j",
+            "1r8CYT0Xz2dhgZ7ykPyU8o",
+            "1r8CYT0Xz2dhgZ7ykPyU8r"
+          ],
+          "extraction_element": [
+            "IfcSlab"
+          ]
+        },
+        {
+          "topic_id": "921df13b-4970-47da-bd09-b71a80e83468",
+          "title": "Too Low Vertical Barriers",
+          "description": "Slabs must be Guarded against Falling\n",
+          "all_guids": [
+            "0DMk1Gofz60BkW8YQc5$WR",
+            "0DMk1Gofz60BkW8YQc5$Wf",
+            "0DMk1Gofz60BkW8YQc5$XV",
+            "0DMk1Gofz60BkW8YQc5$Xv",
+            "0DMk1Gofz60BkW8YQc5$Z0",
+            "0DMk1Gofz60BkW8YQc5$cD",
+            "0DMk1Gofz60BkW8YQc5_OT",
+            "0DMk1Gofz60BkW8YQc5_O_",
+            "0DMk1Gofz60BkW8YQc5_Ph",
+            "0DMk1Gofz60BkW8YQc5_SY",
+            "0DMk1Gofz60BkW8YQc5_TG",
+            "0DMk1Gofz60BkW8YQc5_Tm",
+            "0DMk1Gofz60BkW8YQc5_V7",
+            "0DMk1Gofz60BkW8YQc5_VX",
+            "1ZEoaRdQbAF8ybJt6T1y0F",
+            "1ZEoaRdQbAF8ybJt6T1y4D",
+            "1ZEoaRdQbAF8ybJt6T1y5K",
+            "1ZEoaRdQbAF8ybJt6T1y6t",
+            "1ZEoaRdQbAF8ybJt6T1y7P",
+            "1ZEoaRdQbAF8ybJt6T1y7h",
+            "1ZEoaRdQbAF8ybJt6T1y7z",
+            "1ZEoaRdQbAF8ybJt6T1yO1",
+            "1ZEoaRdQbAF8ybJt6T1yPZ",
+            "1ZEoaRdQbAF8ybJt6T1yRF",
+            "1h3hC3BBjB$Af_CPYDzLeu",
+            "1h3hC3BBjB$Af_CPYDzLhG",
+            "1h3hC3BBjB$Af_CPYDzLhO",
+            "1h3hC3BBjB$Af_CPYDzLjb",
+            "1h3hC3BBjB$Af_CPYDzLtG",
+            "1h3hC3BBjB$Af_CPYDzLtI",
+            "1h3hC3BBjB$Af_CPYDzLtK",
+            "1h3hC3BBjB$Af_CPYDzLtM",
+            "1h3hC3BBjB$Af_CPYDzLtV",
+            "2bkLLv$bP568CSiynWm70X",
+            "2bkLLv$bP568CSiynWm70x",
+            "2bkLLv$bP568CSiynWm71D",
+            "2bkLLv$bP568CSiynWm71Y",
+            "2bkLLv$bP568CSiynWm71e",
+            "2bkLLv$bP568CSiynWm71f",
+            "2bkLLv$bP568CSiynWm71k",
+            "2bkLLv$bP568CSiynWm71l",
+            "2bkLLv$bP568CSiynWm71o",
+            "2bkLLv$bP568CSiynWm71p",
+            "2bkLLv$bP568CSiynWm71z",
+            "2bkLLv$bP568CSiynWm7E1",
+            "2bkLLv$bP568CSiynWm7E6",
+            "2bkLLv$bP568CSiynWm7EK",
+            "2bkLLv$bP568CSiynWm7EL",
+            "2bkLLv$bP568CSiynWm7EM",
+            "2bkLLv$bP568CSiynWm7EN",
+            "2bkLLv$bP568CSiynWm7Eb",
+            "2bkLLv$bP568CSiynWm7Ee",
+            "2bkLLv$bP568CSiynWm7Eg",
+            "2bkLLv$bP568CSiynWm7Eh",
+            "2bkLLv$bP568CSiynWm7_4",
+            "3HU9chNKD4ZQZehthRXeuS",
+            "3_3e8hPlTBFQmkqfJTZ0n3"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "0DMk1Gofz60BkW8YQc5$WR",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "0DMk1Gofz60BkW8YQc5$Wf",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "0DMk1Gofz60BkW8YQc5$XV",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "0DMk1Gofz60BkW8YQc5$Xv",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "0DMk1Gofz60BkW8YQc5$Z0",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "0DMk1Gofz60BkW8YQc5$cD",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "0DMk1Gofz60BkW8YQc5_OT",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "0DMk1Gofz60BkW8YQc5_O_",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "0DMk1Gofz60BkW8YQc5_Ph",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "0DMk1Gofz60BkW8YQc5_SY",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "0DMk1Gofz60BkW8YQc5_TG",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "0DMk1Gofz60BkW8YQc5_Tm",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "0DMk1Gofz60BkW8YQc5_V7",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "0DMk1Gofz60BkW8YQc5_VX",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "1ZEoaRdQbAF8ybJt6T1y0F",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "1ZEoaRdQbAF8ybJt6T1y4D",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "1ZEoaRdQbAF8ybJt6T1y5K",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "1ZEoaRdQbAF8ybJt6T1y6t",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "1ZEoaRdQbAF8ybJt6T1y7P",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "1ZEoaRdQbAF8ybJt6T1y7h",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "1ZEoaRdQbAF8ybJt6T1y7z",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "1ZEoaRdQbAF8ybJt6T1yO1",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "1ZEoaRdQbAF8ybJt6T1yPZ",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "1ZEoaRdQbAF8ybJt6T1yRF",
+              "ifc_type": "IfcRailing"
+            },
+            {
+              "guid": "1h3hC3BBjB$Af_CPYDzLeu",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1h3hC3BBjB$Af_CPYDzLhG",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1h3hC3BBjB$Af_CPYDzLhO",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1h3hC3BBjB$Af_CPYDzLjb",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1h3hC3BBjB$Af_CPYDzLtG",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "1h3hC3BBjB$Af_CPYDzLtI",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "1h3hC3BBjB$Af_CPYDzLtK",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "1h3hC3BBjB$Af_CPYDzLtM",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "1h3hC3BBjB$Af_CPYDzLtV",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm70X",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm70x",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm71D",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm71Y",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm71e",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm71f",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm71k",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm71l",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm71o",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm71p",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm71z",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm7E1",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm7E6",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm7EK",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm7EL",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm7EM",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm7EN",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm7Eb",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm7Ee",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm7Eg",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm7Eh",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm7_4",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXeuS",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "3_3e8hPlTBFQmkqfJTZ0n3",
+              "ifc_type": "IfcStair"
+            }
+          ],
+          "required_guids": [
+            "1h3hC3BBjB$Af_CPYDzLeu",
+            "1h3hC3BBjB$Af_CPYDzLhG",
+            "1h3hC3BBjB$Af_CPYDzLhO",
+            "1h3hC3BBjB$Af_CPYDzLjb"
+          ],
+          "extraction_element": [
+            "IfcSlab"
+          ]
+        },
+        {
+          "topic_id": "13b907c0-0390-40dd-b9ad-28d2ea250914",
+          "title": "Slab.1.1",
+          "description": "Slabs must be Guarded against Falling\nSlab.1.1 has vertical barriers that are not fully guarding its edges.\n",
+          "all_guids": [
+            "1h3hC3BBjB$Af_CPYDzLeu",
+            "1h3hC3BBjB$Af_CPYDzLtl",
+            "2bkLLv$bP568CSiynWm71k",
+            "3HU9chNKD4ZQZehthRXeuJ"
+          ],
+          "all_guids_enriched": [
+            {
+              "guid": "1h3hC3BBjB$Af_CPYDzLeu",
+              "ifc_type": "IfcSlab"
+            },
+            {
+              "guid": "1h3hC3BBjB$Af_CPYDzLtl",
+              "ifc_type": "IfcWall"
+            },
+            {
+              "guid": "2bkLLv$bP568CSiynWm71k",
+              "ifc_type": "IfcColumn"
+            },
+            {
+              "guid": "3HU9chNKD4ZQZehthRXeuJ",
+              "ifc_type": "IfcWall"
+            }
+          ],
+          "required_guids": [
+            "1h3hC3BBjB$Af_CPYDzLeu"
+          ],
+          "extraction_element": [
+            "IfcSlab"
+          ]
+        }
+      ]
+    },
+    "304_3_1_circular_space": {
+      "rule_code": "304.3.1",
+      "rule_title": "304_3_1_circular_space",
+      "question": "What spaces in the current IFC model do not have enough room for wheelchair turning space with the required diameter?",
+      "rule": "304.3.1 Circular Space\nCircular space shall have a diameter of 1.52 m (60 inches) minimum.",
+      "parameters": "Applicable Space Classifications: Balcony, Circulation, Garage, Habitable, Institutional, Lobby, Mercantile, Office, Parking, Production, Refuge, Stair Hall, Workplace",
+      "issues_count": 0,
+      "issues": []
+    },
+    "404_2_5_two_doors_in_series": {
+      "rule_code": "404.2.5",
+      "rule_title": "404_2_5_two_doors_in_series",
+      "question": "What pairs of doors in series in the current IFC model do not have the minimum required distance between them?",
+      "rule": "404.2.5 Two Doors in Series\nDistance between two hinged or pivoted doors in series shall be 48 inches (1220 mm) minimum plus the width of any door swinging into the space.",
+      "parameters": "Space Classification: One space must be Circulation, the other can be any classification (*); Door Defaults: Frame thickness = 0.03 m, Panel thickness = 0.04 m, Threshold height = 0.01 m",
+      "issues_count": 0,
+      "issues": []
+    },
+    "504_2_stair_slab_connection": {
+      "rule_code": "504.2",
+      "rule_title": "504_2_stair_slab_connection",
+      "question": "What stairs in the current IFC model are not properly connected to slabs?",
+      "rule": "504.2 Treads and Risers\nAll stairs shall be connected to slabs.",
+      "parameters": "Stair Classification: Stair*",
+      "issues_count": 0,
+      "issues": []
+    },
+    "504_2_non_uniform_risers_treads": {
+      "rule_code": "504.2",
+      "rule_title": "504_2_non_uniform_risers_treads",
+      "question": "What stairs in the current IFC model have non-uniform riser heights or tread depths?",
+      "rule": "504.2 Treads and Risers\nAll steps on a flight of stairs shall have uniform riser heights and uniform tread depths.",
+      "parameters": "Stair Classification: Stair*",
+      "issues_count": 0,
+      "issues": []
+    },
+    "504_2_tread_length": {
+      "rule_code": "504.2",
+      "rule_title": "504_2_tread_length",
+      "question": "What stairs in the current IFC model have tread lengths that do not meet the required minimum?",
+      "rule": "504.2 Treads and Risers\nTreads shall be 11 inches (280 mm) deep minimum.",
+      "parameters": "Stair Classification: Stair*",
+      "issues_count": 0,
+      "issues": []
+    },
+    "doors_and_windows": {
+      "rule_code": "BIM Validation: Doors and Windows",
+      "rule_title": "doors_and_windows",
+      "question": "What doors or windows in the current IFC model are not located in the same floor as the wall they are related to, or are orphan doors/windows without a relation to any wall?",
+      "rule": "Doors and Windows\nThis rule checks that doors and windows in the model are located in the same floor as the wall they are related to. The rule checks also that the model doesn't contain any orphan doors or windows (a door or a window, which doesn't have a relation to any wall).",
+      "parameters": "Check Orphan Doors and Windows: True",
+      "issues_count": 0,
+      "issues": []
+    },
+    "large_spaces_more_than_one_door": {
+      "rule_code": "Advanced Space Check: Large Spaces Have to Have More than One Door",
+      "rule_title": "large_spaces_more_than_one_door",
+      "question": "What large spaces in the current IFC model do not have the required minimum number of doors?",
+      "rule": "Large Spaces Have to Have More than One Door\nLarge spaces must have at least 2 doors.",
+      "parameters": "Include Space Group Type: Is Undefined; Include Space Area: ≥ 50.0; Exclude - Space Usage: One Of [Outdoor Space, Parking, Terrace]; Target Value: 2; Exclude door = Hatch",
+      "issues_count": 0,
+      "issues": []
+    },
+    "slab_thickness": {
+      "rule_code": "BIM Validation: Slab Thickness",
+      "rule_title": "slab_thickness",
+      "question": "What slabs in the current IFC model have thickness that does not meet the required minimum or maximum?",
+      "rule": "Slab Thickness\nThis rule checks that slab thickness is not too small or too large. Minimum thickness 0.30 m, maximum 1.0 m.",
+      "parameters": "Exclude Slab Building Elements - General: One Of [Fixed Furnishings, Suspended Ceilings]; Include Slab Thickness: ≥ 0.30 m; Include Slab Thickness: ≤ 1.0 m",
+      "issues_count": 0,
+      "issues": []
+    },
+    "space_validation_inside": {
+      "rule_code": "General Space Check: Space Validation",
+      "rule_title": "space_validation_inside",
+      "question": "What spaces in the current IFC model have components incorrectly inside the space (space validation - inside check)?",
+      "rule": "Space Validation\nThis rule checks that space geometry and location are correct. It also checks intersections (inside only) with other components. This template focuses only on the 'inside' check: components that are inside the space.",
+      "parameters": "Include: Wall, CurtainWall, Column, Slab, Roof. Tolerance 0.03 m. Check Bottom surface: True; Check Top surface: False",
+      "issues_count": 0,
+      "issues": []
+    },
+    "space_validation_intersect": {
+      "rule_code": "General Space Check: Space Validation",
+      "rule_title": "space_validation_intersect",
+      "question": "What spaces in the current IFC model intersect with slabs, walls or other components (space validation - intersect check)?",
+      "rule": "Space Validation\nThis rule checks that space geometry and location are correct. It checks that space does not incorrectly intersect with slabs, walls or other components. This template focuses only on the 'intersect' check.",
+      "parameters": "Include: Wall, CurtainWall, Column, Slab, Roof. Tolerance 0.03 m. Check Bottom surface: True; Check Top surface: False; Exclude: If component is fully inside the space.",
+      "issues_count": 0,
+      "issues": []
+    },
+    "spaces_same_storey_same_bottom_elevation": {
+      "rule_code": "Spaces in Same Building Storey Must Have Same Bottom Elevation",
+      "rule_title": "spaces_same_storey_same_bottom_elevation",
+      "question": "What spaces in the same building storey in the current IFC model do not have the same bottom elevation?",
+      "rule": "Spaces in Same Building Storey Must Have Same Bottom Elevation\nThe rule checks that components in the model or in the same building storey with the same construction type have same dimensions.",
+      "parameters": "",
+      "issues_count": 0,
+      "issues": []
+    },
+    "unallocated_areas": {
+      "rule_code": "Unallocated Areas",
+      "rule_title": "unallocated_areas",
+      "question": "Where in the current IFC model are there unallocated areas (floor area not assigned to any space) that exceed the maximum allowed?",
+      "rule": "Unallocated Areas\nThis rule checks that space geometry and location are correct.",
+      "parameters": "Maximum allowed Unallocated space: 0.50 m2; Return Surrounding Walls",
+      "issues_count": 0,
+      "issues": []
+    }
+  }
+}
